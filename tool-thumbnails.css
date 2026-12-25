@@ -1,0 +1,28 @@
+.experiment-grid{position:relative;isolation:isolate}
+.experiment{display:flex;flex-direction:column;position:relative;padding:20px}
+.experiment>div:last-child{margin-top:auto;padding-top:24px;gap:8px;flex-wrap:wrap}
+.experiment [data-cta]{flex-shrink:0}
+.experiment>div:last-child>span{font-size:11px;white-space:nowrap}
+.tool-thumbnail{position:relative;flex:none;height:240px;margin:-20px -20px 24px;overflow:hidden;border-radius:16px 16px 0 0;touch-action:pan-y;background:#9ed0ff}
+.squarekin .tool-thumbnail{background:#77c69c}
+.letterwave .tool-thumbnail{background:#ffd37d}
+.feedback .tool-thumbnail{background:#f47f43}
+.tool-thumbnail-poster{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+.tool-thumbnail[data-rendered=true] .tool-thumbnail-poster{opacity:0}
+.tool-scene-canvas{position:absolute;left:0;top:0;pointer-events:none!important;z-index:2;max-width:none}
+.experiment>h3,.experiment>p,.experiment>div:last-child{position:relative;z-index:3}
+.experiment>p:last-of-type{margin-bottom:0;flex:1}
+@media(max-width:1100px){.tool-thumbnail{height:280px}}
+@media(max-width:760px){.experiment-grid{grid-template-columns:1fr}.tool-thumbnail{height:270px;margin:-20px -20px 20px}.experiment>p{min-height:0}.experiment h3{font-size:24px}.experiment>div:last-child{padding-top:20px}.experiment>p:last-of-type{font-size:15px;line-height:1.6}}
+@media(prefers-reduced-motion:reduce){.tool-thumbnail-poster{transition:none}}
+
+/* Case-study recommendations reuse the exact homepage scene and poster. */
+.explore-bento[data-tool-gallery]{position:relative;isolation:isolate}
+.explore-bento .explore-tool{background:#77c69c}
+.explore-bento .explore-tool--key{background:#9ed0ff}
+.explore-bento .explore-tool .tool-thumbnail{display:block;height:210px;width:calc(100% + 32px);margin:8px -16px 18px;border-radius:0;background:transparent}
+.explore-bento .tool-thumbnail .tool-thumbnail-poster{width:100%;height:100%;margin:0;object-fit:cover;mix-blend-mode:normal;transform:none!important}
+.explore-bento .explore-tool__label,.explore-bento .explore-kicker{position:relative;z-index:3}
+@media(max-width:760px){
+ .explore-bento .explore-tool .tool-thumbnail{grid-column:2;grid-row:2;width:110px;height:120px;margin:-10px -6px -10px 0}
+}

@@ -1,0 +1,29 @@
+.reading-content{height:100%;overflow:auto;overscroll-behavior:contain;background:#f9f7f0;scroll-behavior:smooth}
+.reading-article{width:min(100%,920px);margin:auto;padding:clamp(64px,7vw,112px) clamp(24px,6vw,80px);color:#1b0803;font-family:var(--studio-font)}
+.reading-meta,.reading-byline{font:500 16px/1.5 var(--studio-font);color:#6d625c;margin:0 0 24px}
+.reading-header h1{font:600 clamp(40px,5vw,72px)/1.06 var(--studio-font);letter-spacing:-.05em;margin:0 0 30px}
+.reading-header{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid #ded6c8}
+.reading-preview-label{display:inline-block;padding:7px 12px;border-radius:999px;background:#ffd37d;font-size:14px;color:#1b0803}
+.reading-body{font:400 20px/1.75 var(--studio-font);overflow-wrap:anywhere}
+.reading-body p,.reading-body ul,.reading-body ol,.reading-body blockquote{margin:0 0 1.4em}
+.reading-body ul,.reading-body ol{padding-left:1.35em}.reading-body li{margin-bottom:.65em}
+.reading-body :is(h2,h3,h4){font:600 clamp(26px,3vw,38px)/1.2 var(--studio-font);letter-spacing:-.035em;margin:2em 0 .75em;scroll-margin-top:36px}
+.reading-body figure{margin:40px 0}.reading-body img{display:block;max-width:100%;height:auto;margin:24px auto;border-radius:12px}
+.reading-body figcaption{font-size:14px;line-height:1.5;color:#6d625c;text-align:center}
+.reading-body blockquote{border-left:3px solid #1b0803;padding:12px 0 12px 24px;color:#1b0803}
+.reading-body a{color:#1b0803;text-decoration:underline;text-underline-offset:3px}.reading-body pre{overflow:auto;font-size:16px}
+.reading-original{display:inline-flex;margin-top:40px;padding:16px 22px;border-radius:999px;border:1px solid #ded6c8;color:#1b0803;font:500 16px/1.4 var(--studio-font);text-decoration:none}
+.reading-original:hover{background:#ffd37d}
+.reading-sheet .sheet-title h2{font-size:24px;line-height:1.15}.reading-sheet .sheet-title{margin-bottom:28px}
+.reading-sheet .sheet-toolbar .sheet-sections{padding:0 3px 12px;display:block}
+.reading-sheet .sheet-toolbar .reading-chapter{font-size:15px;padding:10px 12px;margin-bottom:4px}
+.sheet-related{margin-top:28px;min-height:0}
+.sheet-related__eyebrow{margin:0 10px 12px;color:#6d625c;font:500 14px/1.4 var(--studio-font)}
+.sheet-related-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;width:100%;padding:20px;border:1px solid #ffffffa8;border-radius:18px;background:#ffffffa6;color:#1b0803;text-align:left;font-family:var(--studio-font);text-decoration:none;transition:background .2s,transform .3s}
+.sheet-related-card:hover{background:#fff;transform:translateY(-2px)}
+.sheet-related-card__meta{font-size:12px;color:#6d625c}.sheet-related-card strong{font-size:21px;line-height:1.18;letter-spacing:-.035em;font-weight:600}.sheet-related-card__pitch{font-size:14px;line-height:1.5;color:#6d625c}.sheet-related-card__action{font-size:14px;font-weight:500;margin-top:4px}
+.case-sheet .sheet-toolbar .sheet-sections .sheet-related-card{display:flex;align-items:flex-start;gap:12px;white-space:normal;font-size:16px;padding:20px;border:1px solid #ffffffa8;border-radius:18px;background:#ffffffa6;min-height:0}
+.tool-sheet .sheet-toolbar .tool-tabs{flex:0 0 auto}.tool-sheet .sheet-related{flex:1;overflow:auto;padding:2px 3px;margin-top:28px}.tool-sheet .sheet-related-card{margin-bottom:10px;padding:16px}.tool-sheet .sheet-related-card img{width:64px;height:58px;object-fit:cover;border-radius:10px}
+@media(max-width:760px){.reading-article{padding:64px 24px}.reading-header h1{font-size:40px}.reading-body{font-size:18px}.reading-meta,.reading-byline{font-size:14px}.reading-sheet:not(.sheet-navigation-open) .sheet-title h2{font-size:15px}.case-sheet .sheet-related{display:none}.case-sheet.sheet-navigation-open .sheet-related{display:block}.reading-sheet:not(.sheet-navigation-open) .sheet-toolbar .sheet-sections{display:none}.reading-sheet .sheet-title{max-height:65vh}.reading-sheet.sheet-navigation-open .sheet-title{max-height:none}.reading-sheet.sheet-navigation-open .sheet-title h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.reading-content{scroll-behavior:auto}.sheet-related-card{transition:none;transform:none!important}}
+.studio-writing button.essay{width:100%;border-inline:0;background:transparent;text-align:left;color:inherit;font-family:inherit;border-radius:0}

@@ -1,0 +1,121 @@
+/* Two connected principles, composed around the supplied illustration. */
+html body.page-case-reports.studio-detail #main > #principles.report-principles {
+  display: block;
+  padding-block: clamp(28px, 4.4svh, 48px);
+  color: var(--studio-ink);
+}
+
+#principles.report-principles > .shell {
+  max-width: 1240px;
+}
+
+#principles.report-principles .agent-section-heading {
+  max-width: none;
+  margin: 0 0 24px;
+  font: 400 clamp(48px, 4.9vw, 72px)/1.02 var(--studio-display);
+  letter-spacing: -.012em;
+  text-transform: uppercase;
+}
+
+.report-principles__composition {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  width: 100%;
+  max-width: min(960px, calc((100svh - 380px) * 2.819));
+  margin-inline: auto;
+  isolation: isolate;
+}
+
+.report-principles__art {
+  grid-column: 1 / 9;
+  grid-row: 1;
+  position: relative;
+  align-self: end;
+  aspect-ratio: 1432 / 762;
+  overflow: hidden;
+  margin-top: 36px;
+}
+
+/* Crop transparent margins in CSS; preserve the original artwork file. */
+.report-principles__art img {
+  position: absolute;
+  display: block;
+  width: 111.732%;
+  max-width: none;
+  height: auto;
+  left: -5.866%;
+  top: -31.496%;
+}
+
+.report-principles__copy {
+  position: relative;
+  z-index: 1;
+  color: var(--studio-ink);
+}
+
+.report-principles__copy--live {
+  grid-column: 1 / 8;
+  grid-row: 2;
+  max-width: 460px;
+  padding-top: 20px;
+}
+
+.report-principles__copy--author {
+  grid-column: 7 / -1;
+  grid-row: 1;
+  align-self: start;
+  max-width: 430px;
+}
+
+#principles .report-principles__copy h3 {
+  margin: 0 0 12px;
+  color: inherit;
+  font: 650 clamp(23px, 2vw, 28px)/1.18 var(--studio-font);
+  letter-spacing: -.035em;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+#principles .report-principles__copy p {
+  margin: 0;
+  max-width: 42ch;
+  color: inherit;
+  font: 400 16px/1.55 var(--studio-font);
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 900px) {
+  .report-principles__composition { max-width: 720px; }
+  .report-principles__art { grid-column: 1 / -1; margin-top: 132px; }
+  .report-principles__copy--author { grid-column: 8 / -1; }
+  .report-principles__copy--live { grid-column: 1 / 8; }
+}
+
+@media (max-width: 600px) {
+  html body.page-case-reports.studio-detail #main > #principles.report-principles {
+    padding-block: 28px;
+  }
+  #principles.report-principles .agent-section-heading {
+    margin-bottom: 24px;
+    font-size: clamp(40px, 11vw, 56px);
+  }
+  .report-principles__composition { row-gap: 20px; }
+  .report-principles__copy--author {
+    grid-column: 2 / -1;
+    grid-row: 1;
+    max-width: 34ch;
+    justify-self: end;
+  }
+  .report-principles__art {
+    grid-row: 2;
+    margin-top: 0;
+  }
+  .report-principles__copy--live {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    padding-top: 0;
+  }
+  #principles .report-principles__copy h3 { font-size: 24px; }
+}

@@ -1,0 +1,172 @@
+{
+  "open-report": {
+    "description": "A thumb releasing the first spread of an open report",
+    "animatedParts": [
+      "turning-page",
+      "thumb"
+    ]
+  },
+  "coverage": {
+    "description": "A finger pulling an accordion of capabilities open",
+    "animatedParts": [
+      "accordion",
+      "pull"
+    ]
+  },
+  "assistance": {
+    "description": "Four soft tool-shaped fingers growing from one palm",
+    "animatedParts": [
+      "tools"
+    ]
+  },
+  "direction": {
+    "description": "An oversized pointing finger becoming a turning arrow",
+    "animatedParts": [
+      "pointing-arrow"
+    ]
+  },
+  "shared-evidence": {
+    "description": "Two hands inspecting the same piece of evidence",
+    "animatedParts": [
+      "left-hand",
+      "right-hand",
+      "evidence"
+    ]
+  },
+  "authoring-rules": {
+    "description": "A hand threading a flexible rule through an editorial loom",
+    "animatedParts": [
+      "thread",
+      "threading-hand"
+    ]
+  },
+  "team": {
+    "description": "Two elastic arms interlocking into one working loop",
+    "animatedParts": [
+      "connection",
+      "hand"
+    ]
+  },
+  "assemble-evidence": {
+    "description": "A giant paperclip binding different pieces of evidence",
+    "animatedParts": [
+      "binding-clip"
+    ]
+  },
+  "explain-change": {
+    "description": "A pencil becoming the outline of a spoken explanation",
+    "animatedParts": [
+      "voice",
+      "explanation"
+    ]
+  },
+  "cadence": {
+    "description": "A hand winding a calendar around the next reporting cycle",
+    "animatedParts": [
+      "cycle-hand",
+      "winding-hand"
+    ]
+  },
+  "section-breaks": {
+    "description": "Two fingers opening a deliberate gap between pages",
+    "animatedParts": [
+      "left-section",
+      "right-section",
+      "separating-fingers"
+    ]
+  },
+  "resolved-feedback": {
+    "description": "Fingers loosening a knot into a clear continuous line",
+    "animatedParts": [
+      "loosening-knot",
+      "untangling-hand"
+    ]
+  },
+  "rewrite": {
+    "description": "An oversized flexible pencil guided by a full writing hand",
+    "animatedParts": [
+      "writing"
+    ]
+  },
+  "pause-editing": {
+    "description": "Two broad fingers becoming a pause gesture over the writing",
+    "animatedParts": [
+      "pause-hand"
+    ]
+  },
+  "restore-editing": {
+    "description": "A thumb unrolling a ribbon of preserved writing",
+    "animatedParts": [
+      "editable-ribbon",
+      "restoring-thumb"
+    ]
+  },
+  "report-period": {
+    "description": "A hand framing the selected span on a calendar wheel",
+    "animatedParts": [
+      "selected-period",
+      "framing-hand"
+    ]
+  },
+  "date-conflicts": {
+    "description": "A finger choosing between two diverging date paths",
+    "animatedParts": [
+      "choosing-hand"
+    ]
+  },
+  "section-starts": {
+    "description": "A folded report opening into distinct stair-like sections",
+    "animatedParts": [
+      "opening-sections"
+    ]
+  },
+  "keep-writing": {
+    "description": "A soft ribbon tied around the accountant\u2019s signature",
+    "animatedParts": [
+      "preserving-ribbon"
+    ]
+  },
+  "decision-tray": {
+    "description": "A cupped palm collecting three different decisions",
+    "animatedParts": [
+      "first-decision",
+      "second-decision",
+      "third-decision"
+    ]
+  },
+  "handoff": {
+    "description": "Two hands making a bridge for a continuous report",
+    "animatedParts": [
+      "report-bridge",
+      "sending-hand",
+      "receiving-hand"
+    ]
+  },
+  "growing-pages": {
+    "description": "A long report cascading through three generous folds",
+    "animatedParts": [
+      "continuous-pages",
+      "page-reader"
+    ]
+  },
+  "web-report": {
+    "description": "A pointing hand reaching through an open browser window",
+    "animatedParts": [
+      "exploring-hand"
+    ]
+  },
+  "shared-patterns": {
+    "description": "Two finger-shaped components fitting around a shared joint",
+    "animatedParts": [
+      "first-pattern",
+      "second-pattern",
+      "shared-joint"
+    ]
+  },
+  "report-review": {
+    "description": "A large inspection lens gripped around a folded checklist",
+    "animatedParts": [
+      "inspection"
+    ]
+  }
+}

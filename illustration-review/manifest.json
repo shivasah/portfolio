@@ -1,0 +1,42 @@
+[
+  {
+    "key": "persona-emily",
+    "title": "Emily \u00b7 the accountant",
+    "brief": "Checks the figures, adds context and prepares the client report.",
+    "changes": "An adult working pose, a legible ledger and an authored report. Her hand writes on the page while the selected source figure is revealed.",
+    "original": "assets/old/persona-emily.svg",
+    "revised": "assets/new/persona-emily.svg"
+  },
+  {
+    "key": "persona-james",
+    "title": "James \u00b7 the business owner",
+    "brief": "Reads the report to understand what changed and decide what to do.",
+    "changes": "A different posture and silhouette: James studies a held report, with a decision notebook on the desk. The chart and resulting action are revealed in sequence.",
+    "original": "assets/old/persona-james.svg",
+    "revised": "assets/new/persona-james.svg"
+  },
+  {
+    "key": "dependable",
+    "title": "Make live data feel dependable",
+    "brief": "Reports, KPIs, periods and numbers can all change. Make those changes predictable and easy to trust.",
+    "changes": "A continuous ledger passes through an inspection lens. The same figure remains traceable from source to report. Solid ink anchors fine document detail.",
+    "original": "assets/old/dependable.svg",
+    "revised": "assets/new/dependable.svg"
+  },
+  {
+    "key": "authorship",
+    "title": "Keep authorship with the accountant",
+    "brief": "AI can draft the report. The accountant checks the numbers, adds context and decides what to send.",
+    "changes": "A report unfurls beside the accountant\u2019s pen. Commentary and a signature keep the metaphor specific to authorship, with a restrained hand and one highlighted passage.",
+    "original": "assets/old/authorship.svg",
+    "revised": "assets/new/authorship.svg"
+  },
+  {
+    "key": "listen-after-launch",
+    "title": "Listen after launch",
+    "brief": "Prototype testing covered report creation. Later customer feedback exposed expectations around sections and saved dates.",
+    "changes": "A report becomes a listening horn. A customer note feeds back into the document. The impossible object relationship carries the metaphor; the linework stays calm.",
+    "original": "assets/old/listen-after-launch.svg",
+    "revised": "assets/new/listen-after-launch.svg"
+  }
+]

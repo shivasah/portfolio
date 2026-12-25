@@ -1,0 +1,9 @@
+/* A stable reading column inside a full-viewport iframe. Only the ending spans
+   both columns; the parent mask uncovers it under the departing navigation. */
+html.case-embedded{--case-gutter:clamp(256px,22vw,320px);--case-column:calc(100vw - var(--case-gutter))}
+html.case-embedded body.studio-detail #main>section:not(#next-case){width:var(--case-column)!important;max-width:var(--case-column)!important;margin-left:var(--case-gutter)!important;margin-right:0!important}
+html.case-embedded body.studio-detail #main>.case-stack-anchor{width:var(--case-column);margin-left:var(--case-gutter)}
+html.case-embedded .case-cover h1{font-size:clamp(48px,calc((100vw - var(--case-gutter)) * .08),112px)!important}
+html.case-embedded .case-cover figure{width:100%;max-width:100%;box-sizing:border-box}
+@media(max-width:760px){html.case-embedded{--case-gutter:64px}}
+@media print{html.case-embedded{--case-gutter:0px}}

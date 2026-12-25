@@ -1,11 +1,6 @@
 /* Agent Management: focused, stable reading and evidence components.
    These components have distinct names to avoid old overlapping-note rules. */
-@font-face {
-  font-family: "Agent Excalifont";
-  src: local("Excalifont"), local("Excalifont Regular"),
-    url("https://raw.githubusercontent.com/excalidraw/excalidraw/master/packages/excalidraw/fonts/Excalifont/Excalifont-Regular-a88b72a24fb54c9f94e3b5fdaa7481c9.woff2") format("woff2");
-  font-style: normal; font-weight: 400; font-display: swap;
-}
+
 .page-case-agent .agent-section-heading {
   font-family: var(--font-display) !important;
   font-size: clamp(38px,4.5vw,68px);
@@ -22,9 +17,9 @@ body.page-case-agent #overview { padding-block: var(--space-narrative) !importan
 .agent-role-board { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; align-items: stretch; }
 .agent-role-note { position: relative; min-width: 0; min-height: 282px; padding: clamp(24px,2.3vw,34px); display: flex; flex-direction: column; gap: 24px; color: var(--ink); background: var(--paper-2); border-radius: 3px 5px 3px 2px; box-shadow: 2px 8px 20px rgba(41,46,38,.1); }
 .agent-role-note::after { content:""; position: absolute; width: 72px; height: 22px; top: -9px; left: calc(50% - 36px); background: rgba(247,240,207,.53); transform: rotate(-2deg); pointer-events: none; }
-.agent-role-note--orange { background: #e6d8b8; }
-.agent-role-note--yellow { background: #e6d8b8; }
-.agent-role-note--paper { background: #f3f0e7; }
+.agent-role-note--orange { background: #ffd37d; }
+.agent-role-note--yellow { background: #ffd37d; }
+.agent-role-note--paper { background: #f9f7f0; }
 .agent-role-note--ink { background: var(--ink); color: var(--paper); }
 .agent-role-note__index { font: 500 13px/1.4 var(--font-body); }
 .agent-role-note h3 { font-size: clamp(23px,2vw,29px); line-height: 1.14; letter-spacing: -.02em !important; text-wrap: pretty; }
@@ -93,7 +88,7 @@ body.page-case-agent .agent-discovery-header .discovery-v29__heading .h2 { font-
 .agent-pie-external { fill: #f8edc5; }
 .agent-pie-outline { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .agent-pie-echo { fill: none; stroke: var(--ink); opacity: .55; stroke-width: .9; stroke-linejoin: round; }
-body.page-case.page-case-agent .agent-sample-note__pie text { font: 400 32px/1 "Agent Excalifont", "Segoe Print", "Comic Sans MS", cursive !important; fill: var(--ink); }
+body.page-case.page-case-agent .agent-sample-note__pie text { font:400 32px/1 var(--studio-font) !important; fill: var(--ink); }
 .agent-sample-note__legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font: 400 15px/1.4 var(--font-body); }
 .agent-sample-note__legend li { display: flex; align-items: center; gap: 7px; }
 .agent-pie-key { width: 14px; height: 14px; border: 1px solid rgba(41,46,38,.5); border-radius: 2px; }
@@ -105,9 +100,9 @@ body.page-case-agent #learning { padding-block: var(--space-narrative) !importan
 .agent-learning-heading h2 { max-width: 17ch; }
 .agent-learning-heading > p { max-width: 28ch; font: 400 15px/1.5 var(--font-body); color: var(--ink-soft); }
 .agent-learning-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; }
-.agent-learning-note { min-width: 0; background: #e6d8b8; border-radius: 3px; box-shadow: 2px 10px 24px rgba(41,46,38,.10); }
-.agent-learning-note--2, .agent-learning-note--4 { background: #f3f0e7; }
-.agent-learning-note--3 { background: #d7decd; }
+.agent-learning-note { min-width: 0; background: #ffd37d; border-radius: 3px; box-shadow: 2px 10px 24px rgba(41,46,38,.10); }
+.agent-learning-note--2, .agent-learning-note--4 { background: #f9f7f0; }
+.agent-learning-note--3 { background: #ded6c8; }
 .agent-learning-card { width: 100%; min-height: 360px; padding: 26px; display: flex; flex-direction: column; gap: 18px; text-align: left; color: var(--ink); border-radius: inherit; cursor: pointer; }
 .agent-learning-card__space { display: grid; position: relative; min-height: 152px; width: 100%; }
 .agent-learning-card__icon { grid-area: 1 / 1; align-self: start; width: 88px; height: 88px; object-fit: contain; }
@@ -186,8 +181,8 @@ html:not(.js) .agent-learning-card__hint { display: none; }
 .page-case-agent .agent-zfi-learnings { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(140px,.48fr) repeat(2,minmax(0,1fr)); gap: 28px; align-items: stretch; margin-top: 24px; }
 .agent-zfi-learnings__label { padding-top: 16px; }
 .agent-zfi-instruction { max-width: 18ch; margin-top: 14px; font: 400 13px/1.5 var(--font-body); color: rgba(243,240,231,.72); }
-.agent-zfi-note { position: relative; min-width: 0; background: #f3f0e7; color: var(--ink); border-radius: 3px 5px 3px 2px; box-shadow: 2px 8px 20px rgba(0,0,0,.14); }
-.agent-zfi-note--yellow { background: #e6d8b8; }
+.agent-zfi-note { position: relative; min-width: 0; background: #f9f7f0; color: var(--ink); border-radius: 3px 5px 3px 2px; box-shadow: 2px 8px 20px rgba(0,0,0,.14); }
+.agent-zfi-note--yellow { background: #ffd37d; }
 .agent-zfi-note::before { content: ""; position: absolute; top: -10px; left: calc(50% - 36px); width: 72px; height: 22px; background: rgba(247,240,207,.58); transform: rotate(-3deg); pointer-events: none; z-index: 2; }
 .agent-zfi-card { width: 100%; height: 100%; padding: 28px; display: flex; flex-direction: column; gap: 18px; color: var(--ink); text-align: left; border: 0; border-radius: inherit; background: transparent; cursor: pointer; }
 .agent-zfi-card__top { display: flex; align-items: flex-start; justify-content: space-between; font: 500 13px/1.4 var(--font-body); }
@@ -219,7 +214,7 @@ body.page-case-agent .lifecycle-why__body p { font-size: 15px !important; line-h
 /* A local dark surface is explicit so it remains readable during theme changes. */
 body.page-case-agent #main > .decision-band--ink { background: var(--ink) !important; color: var(--paper) !important; }
 body.page-case-agent .decision-band--ink .decision-band__title { color: var(--paper) !important; line-height: 1.1; }
-body.page-case-agent .decision-band--ink .decision-band__copy { color: #e5e2da !important; opacity: 1; }
+body.page-case-agent .decision-band--ink .decision-band__copy { color: #fff1d9 !important; opacity: 1; }
 body.page-case-agent .decision-band__inner { user-select: text; -webkit-user-select: text; }
 @media (max-width: 980px), (max-height: 849px), (prefers-reduced-motion: reduce) {
   body.page-case-agent .lifecycle-scene { height: auto !important; min-height: 0 !important; padding: var(--space-dense) 0 !important; }
@@ -377,7 +372,7 @@ body.page-case-agent #main > :is(.section--ink,.decision-band--ink) {
   background-image: none !important;
 }
 body.page-case-agent #main > .screen-flow {
-  background-color: #08070c !important;
+  background-color: #322725 !important;
   background-image: none !important;
 }
 
@@ -400,7 +395,7 @@ body.page-case-agent #technical-landscape {
   background-image: linear-gradient(to bottom, var(--paper-2) 0, var(--paper) 88px, var(--paper) 100%) !important;
 }
 body.page-case-agent #solution {
-  background-image: linear-gradient(to bottom, var(--paper) 0, #08070c 104px, #08070c 100%) !important;
+  background-image: linear-gradient(to bottom, var(--paper) 0, #322725 104px, #322725 100%) !important;
 }
 
 /* Background annotations are removed; hand-drawn language now belongs only to
@@ -664,7 +659,7 @@ body.page-case-agent .brainstorm-board-v65__caption {
   z-index: 2;
   margin: 0;
   color: #212121;
-  font-family: "Agent Excalifont", "Segoe Print", "Bradley Hand", cursive !important;
+  font-family: var(--studio-font) !important;
   font-size: clamp(12px, 1.28vw, 19px);
   font-weight: 400;
   line-height: 1.18;
@@ -765,9 +760,9 @@ body.page-case-agent .pitch-metric::before {
   transform: rotate(-2deg);
   pointer-events: none;
 }
-body.page-case-agent .pitch-metric--yellow { --pitch-r: -1.7deg; background: #e6d8b8 !important; }
-body.page-case-agent .pitch-metric--orange { --pitch-r: 1.2deg; background: #e6d8b8 !important; margin-top: 22px; }
-body.page-case-agent .pitch-metric--paper { --pitch-r: -.6deg; background: #f3f0e7 !important; margin-top: 5px; }
+body.page-case-agent .pitch-metric--yellow { --pitch-r: -1.7deg; background: #ffd37d !important; }
+body.page-case-agent .pitch-metric--orange { --pitch-r: 1.2deg; background: #ffd37d !important; margin-top: 22px; }
+body.page-case-agent .pitch-metric--paper { --pitch-r: -.6deg; background: #f9f7f0 !important; margin-top: 5px; }
 body.page-case-agent .pitch-metric--ink { --pitch-r: 1.5deg; background: var(--ink) !important; color: var(--paper) !important; margin-top: 27px; }
 body.page-case-agent .pitch-metric strong {
   margin-top: 6px;
@@ -801,7 +796,7 @@ body.page-case-agent #user > .shell { width: 100%; }
 /* Planning & testing is a sticky note in its own right, not paper blending into
    the surrounding background. The tone stays warm and within the page palette. */
 body.page-case-agent .journey__notes .journey-note--2 {
-  background: #e6d8b8 !important;
+  background: #ffd37d !important;
   box-shadow: 2px 18px 42px rgba(41,46,38,.14) !important;
   outline: 1px solid rgba(41,46,38,.07);
 }
@@ -1566,7 +1561,7 @@ body.page-case-agent .architecture-shift-v70 {
   min-height: 100svh;
   display: flex;
   align-items: center;
-  background: #08070c !important;
+  background: #322725 !important;
   color: var(--paper) !important;
   padding-block: clamp(120px, 15svh, 190px) !important;
 }
@@ -1672,7 +1667,7 @@ body.page-case-agent .decision-card-wide-v71 .decision-card-wide-v70__copy {
   opacity: .72 !important;
 }
 body.page-case-agent .decision-card-wide-v71--dark {
-  background: #2d2e31 !important;
+  background: #322725 !important;
   color: var(--paper) !important;
   border-color: rgba(243,240,231,.18) !important;
   box-shadow: 0 18px 48px rgba(0,0,0,.18) !important;
@@ -2101,7 +2096,7 @@ body.page-case-agent .decision-card-v73__architecture-wrap {
 }
 body.page-case-agent .decision-card-v73__architecture-wrap .decision-card-wide-v71 { margin-top: 0 !important; }
 body.page-case-agent .decision-card-section-v73--black {
-  background: #08070c !important;
+  background: #322725 !important;
   color: var(--paper) !important;
   padding-block: clamp(95px,12vh,150px) !important;
 }
@@ -2180,9 +2175,9 @@ body.page-case-agent .design-influence-note::before {
   transform: translateX(-50%) rotate(-2deg);
   background: rgba(243,240,231,.62);
 }
-body.page-case-agent .design-influence-note--orange { background:#e6d8b8; transform:rotate(-1.2deg); }
-body.page-case-agent .design-influence-note--yellow { background:#e6d8b8; transform:translateY(20px) rotate(.8deg); }
-body.page-case-agent .design-influence-note--paper { background:#f3f0e7; transform:translateY(4px) rotate(-.45deg); }
+body.page-case-agent .design-influence-note--orange { background:#ffd37d; transform:rotate(-1.2deg); }
+body.page-case-agent .design-influence-note--yellow { background:#ffd37d; transform:translateY(20px) rotate(.8deg); }
+body.page-case-agent .design-influence-note--paper { background:#f9f7f0; transform:translateY(4px) rotate(-.45deg); }
 body.page-case-agent .design-influence-note--ink { background:var(--ink); color:var(--paper); transform:translateY(24px) rotate(1deg); }
 body.page-case-agent .design-influence-note > span { font:700 12px/1 var(--font-body); opacity:.62; }
 body.page-case-agent .design-influence-note h3 {
@@ -2302,3 +2297,81 @@ body.page-case-agent .agent-learning-card[data-open="true"] .agent-learning-card
 .insight-card>.copy-sm{opacity:0;max-height:0;margin-top:0;overflow:hidden;transition:opacity 240ms ease,max-height 320ms ease,margin-top 320ms ease}
 .insight-card:is(:hover,:focus-within)>.copy-sm{opacity:1;max-height:10rem;margin-top:12px}
 @media(prefers-reduced-motion:reduce){.insight-card>.copy-sm{transition:none!important}}
+
+/* Install journey: supplied illustrations, simple surfaces and readable copy. */
+body.page-case-agent #install-journey .install-journey-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.4vw, 36px);
+  margin-top: clamp(32px, 4vw, 56px);
+  align-items: stretch;
+}
+body.page-case-agent #install-journey .install-journey-step {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(24px, 2.5vw, 36px);
+  border: 0;
+  border-radius: 20px;
+  background: #ffd37d;
+  box-shadow: none;
+  color: #1b0803;
+}
+body.page-case-agent #install-journey .install-journey-step:nth-child(2) { background: #f47f43; }
+body.page-case-agent #install-journey .install-journey-step__art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: clamp(200px, 20vw, 260px);
+  margin-bottom: 28px;
+}
+body.page-case-agent #install-journey .install-journey-step__art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 260px;
+  object-fit: contain;
+  border-radius: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+body.page-case-agent #install-journey .install-journey-step h3 {
+  margin: 0 0 16px !important;
+  font: 600 clamp(25px, 2.05vw, 30px)/1.2 var(--font-body) !important;
+  letter-spacing: -.035em;
+  color: #1b0803 !important;
+}
+body.page-case-agent #install-journey .install-journey-step ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 1.05em;
+  list-style: disc;
+}
+body.page-case-agent #install-journey .install-journey-step li {
+  padding-left: 2px;
+  font: 500 18px/1.5 var(--font-body) !important;
+  color: #1b0803 !important;
+  opacity: 1 !important;
+}
+body.page-case-agent #install-journey .install-journey-step li::marker { color: #1b0803; }
+@media (max-width: 1050px) and (min-width: 761px) {
+  body.page-case-agent #install-journey .install-journey-step { padding: 24px; }
+  body.page-case-agent #install-journey .install-journey-step li { font-size: 17px !important; }
+}
+@media (max-width: 760px) {
+  body.page-case-agent #install-journey .install-journey-grid { grid-template-columns: 1fr; gap: 20px; }
+  body.page-case-agent #install-journey .install-journey-step { padding: 28px; }
+  body.page-case-agent #install-journey .install-journey-step__art { height: 220px; margin-bottom: 24px; }
+  body.page-case-agent #install-journey .install-journey-step h3 { font-size: 28px !important; }
+}
+
+/* Keep the long evaluation takeaway subordinate to chapter headings. */
+html body.page-case-agent #hierarchy-iteration h2 {
+  max-width: 36ch;
+  font-size: clamp(26px, 3vw, 44px) !important;
+  line-height: 1.18 !important;
+  letter-spacing: -.035em !important;
+  text-wrap: balance;
+}

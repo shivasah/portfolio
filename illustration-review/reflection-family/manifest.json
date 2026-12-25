@@ -1,0 +1,278 @@
+{
+  "open-report": {
+    "title": "First release",
+    "description": "A report becomes a paper kite, held by a hand and released toward a sharing link.",
+    "animatedParts": [
+      "report-kite",
+      "share-link",
+      "launch-glint"
+    ],
+    "gestures": [
+      "string"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "coverage": {
+    "title": "Feature coverage",
+    "description": "A hand sets the next report tile into a generous, growing mosaic; the tiny legacy sheet sits below.",
+    "animatedParts": [
+      "placing-new-capability",
+      "growth-marks"
+    ],
+    "gestures": [
+      "place-tile"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "assistance": {
+    "title": "Four AI features",
+    "description": "A giant pen sets four ideas in motion above an authored report.",
+    "animatedParts": [
+      "assisting-pen",
+      "idea-1",
+      "idea-2",
+      "idea-3",
+      "idea-4"
+    ],
+    "gestures": [
+      "write"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "direction": {
+    "title": "Set the product direction",
+    "description": "A pen becomes the needle of a compass, pointing toward the report on the horizon.",
+    "animatedParts": [
+      "pen-needle",
+      "report-horizon"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "shared-evidence": {
+    "title": "Share the research",
+    "description": "A paper observation table brings a pen and an inspection lens to the same evidence.",
+    "animatedParts": [
+      "taking-notes",
+      "looking-together"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "authoring-rules": {
+    "title": "Work through the authoring rules",
+    "description": "A report passes through a paper hourglass and settles into deliberate sections.",
+    "animatedParts": [
+      "report-through-time",
+      "date-tab"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "team": {
+    "title": "Build with the wider team",
+    "description": "Two hands balance a report mobile around one shared centre.",
+    "animatedParts": [
+      "central-report"
+    ],
+    "gestures": [
+      "support-left",
+      "hook-right"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "assemble-evidence": {
+    "title": "Assemble the evidence",
+    "description": "Chart fragments flow through a paper funnel into a coherent report.",
+    "animatedParts": [
+      "coherent-report",
+      "chart-fragment",
+      "observation-fragment",
+      "adding-evidence"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "explain-change": {
+    "title": "Explain what changed",
+    "description": "A suspended report lantern shines, making the relationship between two sets of figures visible.",
+    "animatedParts": [
+      "illuminated-change",
+      "report-lantern"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "cadence": {
+    "title": "Deliver on a cadence",
+    "description": "A report pendulum releases the next page with each measured swing.",
+    "animatedParts": [
+      "report-pendulum",
+      "next-release"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "section-breaks": {
+    "title": "Make section breaks visible",
+    "description": "A large bookmark becomes a clean boundary between two flowing chapters.",
+    "animatedParts": [
+      "earlier-chapter",
+      "fresh-chapter",
+      "placing-the-boundary"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "resolved-feedback": {
+    "title": "The complaint stopped appearing",
+    "description": "A hand smooths a crumpled feedback bubble into a clear, calm message.",
+    "animatedParts": [
+      "crumpled-feedback",
+      "smoothing-hand"
+    ],
+    "gestures": [
+      "smooth-feedback"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "rewrite": {
+    "title": "Rewrite text in the editor",
+    "description": "A rolling pen smooths a tangled sentence into clear lines while the page stays in place.",
+    "animatedParts": [
+      "rolling-pen"
+    ],
+    "gestures": [
+      "press-roller"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "pause-editing": {
+    "title": "Pause summary editing",
+    "description": "A glass cloche protects an authored paragraph; the pen waits beside it.",
+    "animatedParts": [
+      "protective-cloche",
+      "waiting-pen"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "restore-editing": {
+    "title": "Bring editing back",
+    "description": "The cloche lifts and the preserved paragraph opens toward a waiting pen.",
+    "animatedParts": [
+      "lifting-the-cloche",
+      "editing-returns"
+    ],
+    "gestures": [
+      "lift-lid"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "report-period": {
+    "title": "Show the report period",
+    "description": "A folded report becomes a sundial; two date beads anchor the selected span.",
+    "animatedParts": [
+      "paper-sundial",
+      "setting-period-end",
+      "saved-date"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "date-conflicts": {
+    "title": "Ask about conflicts",
+    "description": "Two calendar edges meet at a zipper; a hand pauses the slider at their mismatch.",
+    "animatedParts": [
+      "pausing-at-mismatch",
+      "review-question"
+    ],
+    "gestures": [
+      "zipper"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "section-starts": {
+    "title": "Show the next section",
+    "description": "A hand peels back a curved manuscript to reveal a fresh section and its opening line.",
+    "animatedParts": [
+      "peeling-the-old-page",
+      "section-marker"
+    ],
+    "gestures": [
+      "peel-page"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "keep-writing": {
+    "title": "Keep the accountant\u2019s writing",
+    "description": "A bent fountain pen shelters a signature from passing update arrows.",
+    "animatedParts": [
+      "sheltering-pen"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "decision-tray": {
+    "title": "Put decisions in one place",
+    "description": "A report becomes a mailbox that receives several kinds of review note through one opening.",
+    "animatedParts": [
+      "adding-a-decision",
+      "comment-note"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "handoff": {
+    "title": "Include migration in onboarding",
+    "description": "A hand transplants a report with its roots intact into a larger folder-shaped pot.",
+    "animatedParts": [
+      "report-with-intact-roots"
+    ],
+    "gestures": [
+      "cradle-roots"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "growing-pages": {
+    "title": "Pages and sections",
+    "description": "A continuous report spine branches into generous page leaves.",
+    "animatedParts": [
+      "growing-page-canopy"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "web-report": {
+    "title": "A web version",
+    "description": "A report becomes a small planet, explored through a free-orbiting sharing link.",
+    "animatedParts": [
+      "report-planet",
+      "exploration-orbit",
+      "shareable-link"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "shared-patterns": {
+    "title": "Shared builder patterns",
+    "description": "One hand-held stamp leaves the same reusable control on two different reports.",
+    "animatedParts": [
+      "shared-control-stamp"
+    ],
+    "gestures": [
+      "stamp"
+    ],
+    "edition": "anatomy-refined-2026-12-19"
+  },
+  "report-review": {
+    "title": "A report-wide review panel",
+    "description": "An eye on a paper periscope surveys dates and changes across the whole report.",
+    "animatedParts": [
+      "review-periscope",
+      "saved-date-to-review"
+    ],
+    "gestures": [],
+    "edition": "anatomy-refined-2026-12-19"
+  }
+}

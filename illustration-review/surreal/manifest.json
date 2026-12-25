@@ -1,0 +1,42 @@
+[
+  {
+    "key": "persona-emily",
+    "title": "Emily \u00b7 the report-maker",
+    "brief": "Turns verified evidence into a client report with her own explanation.",
+    "concept": "The ledger continues through her working arm and becomes the report. Ruled lines travel into the commentary before her pen finishes the passage.",
+    "before": "assets/before/persona-emily.svg",
+    "after": "assets/after/persona-emily.svg"
+  },
+  {
+    "key": "persona-james",
+    "title": "James \u00b7 a report he can step into",
+    "brief": "Moves from the summary to evidence and a useful next step.",
+    "concept": "The report\u2019s chart unfolds into a route beneath its reader. James places his foot on the same surface he is reading.",
+    "before": "assets/before/persona-james.svg",
+    "after": "assets/after/persona-james.svg"
+  },
+  {
+    "key": "dependable",
+    "title": "One figure, two views",
+    "brief": "The source value and the reported value are appearances of one connected fact.",
+    "concept": "A single ink numeral passes through two paper apertures. The leaves part to expose the common body, then settle around it.",
+    "before": "assets/before/dependable.svg",
+    "after": "assets/after/dependable.svg"
+  },
+  {
+    "key": "authorship",
+    "title": "A report bound by its author",
+    "brief": "The accountant decides what the report contains and what can leave it.",
+    "concept": "The hand is the binding. Pages grow from the fingers; the thumb holds the chosen passage while the drafts turn.",
+    "before": "assets/before/authorship.svg",
+    "after": "assets/after/authorship.svg"
+  },
+  {
+    "key": "listen-after-launch",
+    "title": "The page listens back",
+    "brief": "Customer feedback changes a report workflow already in use.",
+    "concept": "The page\u2019s margin becomes a listening fold. The response follows its inner channel and returns as a new section in the same sheet.",
+    "before": "assets/before/listen-after-launch.svg",
+    "after": "assets/after/listen-after-launch.svg"
+  }
+]

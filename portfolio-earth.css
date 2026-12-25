@@ -1,16 +1,16 @@
 /* v125: limestone, olive and burnt clay.
    Colour-only theme. Typography, geometry, animation timing and product UI are unchanged. */
 :root {
-  --earth-limestone:#f3f0e7;
-  --earth-stone:#e4dfd2;
-  --earth-ink:#292e26;
-  --earth-secondary:#666c5e;
-  --earth-moss:#4f6248;
-  --earth-clay:#9c4e3b;
-  --earth-forest:#252f29;
-  --earth-sage:#d7decd;
-  --earth-oat:#e6d8b8;
-  --earth-on-dark:#f3f0e7;
+  --earth-limestone:#f9f7f0;
+  --earth-stone:#ffd37d;
+  --earth-ink:#1b0803;
+  --earth-secondary:#6d625c;
+  --earth-moss:#6d625c;
+  --earth-clay:#f47f43;
+  --earth-forest:#1b0803;
+  --earth-sage:#ded6c8;
+  --earth-oat:#ffd37d;
+  --earth-on-dark:#f9f7f0;
   --earth-on-dark-muted:#c5cbbf;
   --paper:var(--earth-limestone);
   --paper-2:var(--earth-stone);
@@ -56,7 +56,7 @@ html body :is(.decision-fixed,.decision-card-wide-v70,.decision-card-wide-v71) {
 }
 
 /* The portrait keeps its photographic backdrop; no person/photo recolouring. */
-html body.page-home #main > #intro.intro-portrait-section {background-color:#121212!important;color:var(--earth-on-dark)!important}
+html body.page-home #main > #intro.intro-portrait-section {background-color:#322725!important;color:var(--earth-on-dark)!important}
 html body.page-home #intro .intro-portrait__quote span {color:var(--earth-on-dark-muted)}
 html body.page-home :is(#writing,#vibes) {--paper:var(--earth-limestone);--paper-2:var(--earth-stone);--ink:var(--earth-ink);--ink-soft:var(--earth-secondary);--orange:var(--earth-clay);--shelf-bg:var(--earth-stone);--tools-bg:var(--earth-stone)}
 html body.page-home #beyond {background-color:var(--earth-limestone)!important}

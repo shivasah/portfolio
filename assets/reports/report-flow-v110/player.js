@@ -136,6 +136,7 @@ function applyCam(){
   const {z,cx,cy} = camS;
   const tx = Math.min(0, Math.max(1440-1440*z, 720-cx*z)), ty = Math.min(0, Math.max(960-960*z, 480-cy*z));
   cam.style.transform = `translate(${tx.toFixed(2)}px,${ty.toFixed(2)}px) scale(${z.toFixed(4)})`;
+  placeCur();
 }
 async function zoom(z, cx, cy, dur=900){
   const a = {...camS};
@@ -144,7 +145,12 @@ async function zoom(z, cx, cy, dur=900){
 
 /* ---------- cursor ---------- */
 const cs = { x:980, y:600 };
-const placeCur = () => cur.style.transform = `translate(${cs.x.toFixed(2)}px,${cs.y.toFixed(2)}px)`;
+const placeCur = () => {
+ const pointerScale=Math.min(3.5,Math.max(.5,11/(18*($('#screen').clientWidth/1440)*camS.z)));
+ cur.style.transform = `translate(${cs.x.toFixed(2)}px,${cs.y.toFixed(2)}px) scale(${pointerScale.toFixed(3)})`;
+ cur.style.setProperty('--label-x',cs.x+102*pointerScale>1440?'-86px':'20px');
+ cur.style.setProperty('--label-y',cs.y+68*pointerScale>960?'-42px':'34px');
+};
 async function move(x, y, {dur, onUpdate}={}){
   const x0=cs.x, y0=cs.y, dx=x-x0, dy=y-y0, d=Math.hypot(dx,dy);
   if (d < 1) return;
@@ -487,11 +493,11 @@ document.addEventListener('visibilitychange',()=>{
 });
 addEventListener('pagehide',stop);
 const screenEl=$('#screen'),stageEl=$('#stage');
-function resize(){stageEl.style.transform=`scale(${screenEl.clientWidth/1440})`;}
+function resize(){stageEl.style.transform=`scale(${screenEl.clientWidth/1440})`;placeCur();}
 if('ResizeObserver' in window)new ResizeObserver(resize).observe(screenEl);
 addEventListener('resize',resize);resize();
 window.ReportFlow={
- get state(){return{version:138,started,playing,shown,requested,visible,
+ get state(){return{version:140,started,playing,shown,requested,visible,
   suspended:Boolean(playing&&!canAdvance()),view:curView?curView._id:null,
   cursor:{...cs},camera:{...camS},canvasScroll:curView?curView._s:0,
   reduced:REDUCED,allowMotion};},

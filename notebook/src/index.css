@@ -1,0 +1,19 @@
+/* Tailwind 4 theme and utilities, without Preflight: the existing multi-page
+   portfolio owns its reset and product-demo styles. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "tw-animate-css";
+@import "./cta.css";
+@source "../components";
+@theme inline {
+ --color-accent-green: var(--accent-green);
+ --color-foreground: var(--studio-ink);
+}
+:root { --accent-green: #c5f83a; }
+[data-highlight] { color: #13161d; }
+
+.highlight-stroke { left: -.06em; right: -.06em; }
+[data-highlight]:not([data-highlight-mounted]) {
+ background: linear-gradient(transparent 12%, var(--accent-green) 12%, var(--accent-green) 88%, transparent 88%);
+}

@@ -1,0 +1,12 @@
+/* Subsections flow normally. Only each explorer chapter's final viewport holds. */
+.case-stack-anchor{display:block;position:relative;height:0;pointer-events:none}
+html body.studio-detail #main>.case-flow-section{position:relative;background-color:var(--chapter-paper,#fbfcfa)!important}
+html body.studio-detail #main>.case-stack-chapter{
+ position:sticky!important;top:var(--chapter-top,0px)!important;z-index:var(--chapter-order,1);
+ isolation:isolate;background-color:var(--chapter-paper,#fbfcfa)!important;overflow:clip;
+}
+.case-stack-shade{position:absolute;inset:0;z-index:100;pointer-events:none;background:#0c2019;opacity:var(--chapter-dim,0)}
+.case-stack-chapter.is-stepping-back{clip-path:inset(var(--chapter-crop,0px) 0 0 round var(--chapter-radius,0px));pointer-events:none}
+.case-stack-chapter.is-covered{visibility:hidden;opacity:0!important}
+html body.studio-detail #main.case-stack-measuring>.case-stack-chapter{position:relative!important;top:auto!important;transform:none!important;clip-path:none!important}
+@media print{html body.studio-detail #main>.case-stack-chapter{position:relative!important;top:auto!important;transform:none!important;clip-path:none!important;overflow:visible!important;visibility:visible!important;opacity:1!important}.case-stack-shade{display:none}}

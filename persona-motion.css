@@ -2,9 +2,9 @@
    SVG geometry, texture, timing and motion curves come from the supplied HTML.
    All classes, keyframes and SVG IDs are namespaced to protect the portfolio. */
 .persona-motion {
-  --pm-paper: var(--paper, #f3f0e7);
-  --pm-ink: var(--ink, #292e26);
-  --pm-orange: var(--orange, #9c4e3b);
+  --pm-paper: var(--paper, #f9f7f0);
+  --pm-ink: var(--ink, #1b0803);
+  --pm-orange: var(--orange, #924b2f);
   position: relative;
   width: 100%;
   max-width: 520px;
@@ -32,7 +32,7 @@
   flex-wrap: wrap;
   gap: 8px 12px;
   margin: 12px 0 0;
-  color: var(--ink-soft, #666c5e);
+  color: var(--ink-soft, #6d625c);
   font: 400 13px/1.5 var(--font-body, sans-serif);
 }
 .persona-motion--adnan .persona-motion__caption { justify-content: flex-end; }
@@ -46,7 +46,7 @@
   border: 1px solid var(--line, rgba(41,46,38,.22));
   border-radius: 999px;
   background: transparent;
-  color: var(--ink-soft, #666c5e);
+  color: var(--ink-soft, #6d625c);
   font: 500 11px/1.2 var(--font-body, sans-serif);
   white-space: nowrap;
   cursor: pointer;

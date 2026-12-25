@@ -1,0 +1,13 @@
+.tool-sheet .tool-tabs{border-bottom:1px solid #e2e8e3}
+.tool-sheet .tool-tabs [aria-selected=true]{background:#e2eee6;color:#104b3b}
+.tool-sheet [hidden]{display:none!important}
+.tool-sheet .sheet-content{background:#fff}
+.tool-about-panel{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:clamp(32px,6vw,80px);background:#fbfcfa}
+.tool-about{max-width:760px;margin-inline:auto}
+.tool-about h2{font:650 clamp(36px,5vw,64px)/1.08 var(--studio-font);letter-spacing:-.04em;margin:0 0 24px}
+.tool-about .tool-dialog__intro{font-size:clamp(21px,2.2vw,28px);line-height:1.45;letter-spacing:-.02em;color:#354a3e;max-width:680px}
+.tool-about h3{font:600 25px/1.3 var(--studio-font);letter-spacing:-.02em;margin:48px 0 16px}
+.tool-about p:not(.tool-dialog__intro){font-size:18px;line-height:1.7;max-width:680px;color:#536359}
+.tool-about .tool-dialog__foot{margin-top:40px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.tool-about .avail,.tool-about .tools-pill{font-size:13px;color:#626974}
+@media(max-width:760px){.tool-about-panel{padding:32px 24px}.tool-about p:not(.tool-dialog__intro){font-size:16px}.tool-about h3{margin-top:32px;font-size:22px}}

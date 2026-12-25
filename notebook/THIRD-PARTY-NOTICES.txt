@@ -1,0 +1,162 @@
+Componentry - Newsletter Bookshelf reference/adapted sizing and motion helpers
+https://github.com/harshjdhv/componentry
+https://componentry.dev/docs/components/newsletter-bookshelf
+
+The static portfolio adaptation is in home.css and index.html.
+The original React / WebGL runtime is not included.
+
+MIT License
+
+Copyright (c) 2026 Harsh Jadhav
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Additional design reference: Case Study Flip Stack
+https://componentry.dev/docs/components/case-study-flip-stack
+This release implements the documented interaction with native static-site code;
+it does not contain the reference component's implementation or Framer Motion.
+
+Lastoria: the owner supplied the font used to produce the fixed-word vector
+lettering. No font file is bundled. The artwork is limited to "shiva".
+
+
+Character hero (v57):
+Runtime and image atlas supplied by the portfolio owner in
+luxury-character-hero-q95(1).zip. Original frame bytes are retained, with the
+engine adapted for inline portfolio integration and lifecycle suspension. The
+source package supplied no separate license text; this integration does not
+assert new ownership or licensing terms. No font binaries are distributed.
+
+V110 NOTE LETTERING
+The four fixed doctor-note lines are outlined from the handwriting supplied in the owner's report-tools demo. The portfolio preloader supplies only name outlines. No font binaries or embedded font programs are included. A locally installed Lastoria can be used by the browser.
+
+
+NOVEMBER 2026 REDESIGN
+
+GSAP and ScrollTrigger 3.13.0
+Copyright (c) 2008-2025 GreenSock. All rights reserved.
+https://gsap.com/standard-license
+Upstream notices are retained in vendor/gsap-3.13.0.min.js,
+vendor/ScrollTrigger-3.13.0.min.js and vendor/GSAP-README.md.
+
+Lenis 1.3.17, MIT
+https://github.com/darkroomengineering/lenis
+License: vendor/LENIS-LICENSE
+
+Liquid Glass JS by dashersw, MIT
+https://github.com/dashersw/liquid-glass-js
+The bundled container.js, button.js, glass.css and LICENSE are unchanged.
+The portfolio-specific lifecycle/rendering adapter is studio-glass.js.
+License: vendor/liquid-glass/LICENSE
+
+html2canvas 1.4.1 by Niklas von Hertzen, MIT
+https://github.com/niklasvh/html2canvas
+License: vendor/licenses/html2canvas.txt
+
+React 19.1.0, React DOM 19.1.0, clsx 2.1.1, tailwind-merge 3.3.1,
+Tailwind CSS 4.1.11, tw-animate-css 1.3.4: MIT.
+Their license texts are retained in vendor/licenses/.
+Development tool licenses are also available in installed npm packages.
+The supplied HighlightText component was provided by the portfolio owner.
+
+Manrope variable typeface by Mikhail Sharanda and contributors, SIL OFL 1.1
+Source: https://github.com/google/fonts/tree/main/ofl/manrope
+Local font: assets/fonts/manrope-latin.ttf
+License: assets/fonts/Manrope-OFL.txt
+
+Solar icon set by 480 Design, CC BY 4.0
+https://www.figma.com/community/file/1166831539721848736
+https://creativecommons.org/licenses/by/4.0/
+Source: @iconify-json/solar 1.2.2, distributed by Iconify
+https://github.com/iconify/icon-sets/blob/master/collections.md#solar
+Seven outline icons were extracted into assets/icons/. Original path data is
+retained; sizing, stroke color and presentation are controlled by the site.
+
+Design references, not copied brand assets:
+Google Team USA: https://sports.withgoogle.com/teamusa/
+Used for pacing, typography scale, layered image cards and floating-photo motion.
+The website uses original portfolio content, Inter and owner-supplied imagery.
+String Tie Footer by Kedhareswer Naidu:
+https://21st.dev/@kedhareswer/components/string-tie-footer
+The component source was supplied by the portfolio owner and adapted in
+components/ui/string-tie-footer.tsx. Attribution: Kedhareswer Naidu, MIT.
+Adaptations include owner content/signature, forest colors, keyboard focus,
+responsive note layout, and demand-driven canvas lifecycle handling.
+The MIT permission and warranty terms printed above apply to this component.
+
+Card Fan visual reference: https://annnimate.com/animations/card-fan
+The portfolio fan and its scroll/flip interactions are original code. No reference
+source or photographic assets were copied. The owner-supplied stacking video and
+font/color screenshots were visual references only and are not bundled.
+
+Inter by Rasmus Andersson and contributors, SIL OFL 1.1
+Source: https://github.com/google/fonts/tree/main/ofl/inter
+Local font: assets/fonts/inter-latin.woff2
+License: assets/fonts/Inter-OFL.txt
+
+
+Unslop workflow credit: Damir Sokolovsky (@heydamir), CC BY 4.0
+https://x.com/heydamir
+https://creativecommons.org/licenses/by/4.0/
+The redesign uses the owner's existing content, public verified claims, product
+screenshots, portrait and event photos. No generated people, stock endorsements,
+Google assets, or invented customer results were added.
+
+The earlier notices above document retained legacy code and artwork; some of
+those homepage treatments were replaced in the current redesign.
+
+Meadow Rise Footer CTA, source supplied by the portfolio owner.
+Only the pill CTA markup, arrow path, hover fill, arrow transition and pointer
+response were extracted into components/ui/meadow-cta.tsx and src/cta.css.
+The full meadow footer, landscape, newsletter, brand and default links are not
+bundled. The supplied text included no separate author or license notice; this
+adaptation does not assert a new license for that source.
+
+Matter.js 0.20.0 by Liam Brummitt, MIT
+https://github.com/liabru/matter-js
+License: vendor/matter-LICENSE.txt
+Object Clump motion reference: https://pmndrs.github.io/examples/object-clump/
+The circular report cards and their DOM physics adapter are original code.
+No reference source, models or materials were copied.
+
+Three.js 0.180.0, MIT. Copyright Three.js Authors.
+https://github.com/mrdoob/three.js
+License: vendor/three/LICENSE
+RoomEnvironment import was changed to the locally hosted module.
+Bubble motion/material reference: https://pmndrs.github.io/examples/bestservedbold-christmas-baubles/
+The 95-agent-bubble illustration is original procedural geometry and simulation.
+Each bubble represents 1,000 agents; the reference artwork was not copied.
+
+Tool thumbnails (2026-11-22)
+Original procedural Three.js meshes, with still previews rendered from those meshes.
+Bun character silhouette and lilac/aqua palette adapted from the owner's Keygobblin
+public app at https://keygobblin.vercel.app/ . Squarekin and Letterwave references:
+https://squarekin.vercel.app/ and https://letterwave.vercel.app/ .
+The QR matrix encodes the public Squarekin URL; generated with Python qrcode 8.2
+as an authoring-only tool (not a shipped runtime dependency).
+
+Learning-card shape reference (2026-11-22)
+Notched Project Card by Maud Benaddi, displayed as MIT on 21st.dev:
+https://21st.dev/@maudbenaddi/components/notched-project-card
+The rounded inset notch and corner joins were implemented in local CSS after
+inspecting the public preview. Existing portfolio lesson text and icons remain;
+no reference photographs, identity, or demo copy are included.
+
+Section Stack motion reference: https://annnimate.com/animations/section-stack
+Public preview and behavior description by Annnimate / Good Fella informed the chapter transitions. Implementation is original; no locked source or reference assets are redistributed.
