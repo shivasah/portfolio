@@ -46,3 +46,9 @@
 
 #screen{width:100%;height:100%;border-radius:0;aspect-ratio:auto;box-shadow:none}
 .loading{position:absolute;inset:0;display:grid;place-items:center;font:400 14px/1.5 var(--f);background:#fff;color:#555;z-index:40}
+
+/* Persona cursor shares the visitor arrow/label shape, with its own color. */
+@font-face{font-family:Inter;src:url('../../fonts/inter-latin.woff2') format('woff2');font-weight:100 900;font-display:swap}
+#cursor svg{width:30px;height:40px;filter:drop-shadow(0 2px 3px #11151c20)}
+.demo-cursor-label{position:absolute;left:var(--label-x,20px);top:var(--label-y,34px);padding:6px 12px;border-radius:12px;background:#7852c7;color:#fff;white-space:nowrap;font:600 18px/22px Inter,Arial,sans-serif;box-shadow:0 6px 14px #11151c1a}
+.ripple{background:#7852c733;border-color:#7852c7aa}

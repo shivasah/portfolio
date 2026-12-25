@@ -116,15 +116,15 @@ body.mr-story-v135 #legacy .mr-pages-motion-v137{
 }
 body.mr-story-v135 #legacy .mr-pages-motion-v137__frame{
   width:100%;aspect-ratio:16/9;overflow:hidden;
-  background:var(--earth-limestone,#f3f0e7);
+  background:var(--earth-limestone,#f9f7f0);
   border:1px solid rgba(41,46,38,.18);border-radius:8px;
 }
 body.mr-story-v135 #legacy .mr-pages-motion-v137__frame iframe{
   display:block;width:100%;height:100%;border:0;
-  background:var(--earth-limestone,#f3f0e7);
+  background:var(--earth-limestone,#f9f7f0);
 }
 body.mr-story-v135 #legacy .mr-pages-motion-v137 figcaption{
-  margin-top:18px;color:var(--earth-moss,#4f6248);
+  margin-top:18px;color:var(--earth-moss,#6d625c);
   font:400 15px/1.5 var(--font-body);
 }
 body.mr-story-v135 #legacy .mr-story-note-pair-v135{

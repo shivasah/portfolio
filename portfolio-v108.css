@@ -10,7 +10,7 @@ html.is-ready:not(.is-leaving) .page-wipe.is-lastoria{transition:transform .42s 
 
 /* The portrait's original dark backdrop melts into the entire section. */
 html body.page-home #main > #intro.intro-portrait-section{
- background:#121212!important;color:#f3f0e7!important;
+ background:#322725!important;color:#f9f7f0!important;
  padding:0!important;min-height:100svh;isolation:isolate;
 }
 #intro .intro-portrait{
@@ -53,9 +53,9 @@ html body.page-home #main > #intro.intro-portrait-section{
 /* Shelf: consistent selected state, actual information flow, a stable front
    plane and an inset end stop. No card descenders pass through the ledge. */
 #writing,#vibes{
- --font-display:'Cabinet Grotesk',Arial,sans-serif;
- --font-body:'Syne',Arial,sans-serif;
- --font-hand:'Syne',Arial,sans-serif;
+ --font-display:var(--studio-font);
+ --font-body:var(--studio-font);
+ --font-hand:var(--studio-font);
 }
 #writing .w-grid{width:min(100%,1440px)!important;grid-template-columns:minmax(280px,380px) minmax(0,1fr);align-items:center;gap:clamp(30px,5vw,76px)}
 #writing .w-stage{min-width:0;height:500px;perspective:1500px;perspective-origin:50% calc(100% - 32px);overflow:visible}
@@ -260,7 +260,7 @@ html body .cursor-scribble .cursor-scribble__halo{fill:none!important;stroke:#11
 html body .cursor-scribble .cursor-scribble__loop{fill:none!important;stroke:#fff!important;stroke-width:1.9!important;stroke-linecap:round;stroke-linejoin:round;opacity:1!important}
 html body .cursor-scribble .cursor-scribble__dot-halo{fill:#111!important;stroke:none!important}
 html body .cursor-scribble .cursor-scribble__dot-rim{fill:#fff!important;stroke:none!important}
-html body .cursor-scribble .cursor-scribble__dot{fill:#9c4e3b!important;stroke:none!important}
+html body .cursor-scribble .cursor-scribble__dot{fill:#924b2f!important;stroke:none!important}
 /* Native top-layer dialogs must never have a hidden OS cursor behind their
    backdrop. Other parts of the site retain the magnetic scribble. */
 html.has-custom-cursor:has(dialog[open]) .cursor-scribble{visibility:hidden!important}
@@ -270,7 +270,7 @@ html.has-custom-cursor dialog[open] :is(button,a){cursor:pointer!important}
 
 /* Keep the underlying page and header out of the first paint altogether;
    fade the loader onto a quiet dark field rather than onto unready content. */
-html.js:not(.is-ready) body:is(.page-home,.page-case-agent,.page-case-reports){background:#252f29!important}
+html.js:not(.is-ready) body:is(.page-home,.page-case-agent,.page-case-reports){background:#1b0803!important}
 html.js:not(.is-ready) body #main,
 html.js:not(.is-ready) body #contact,
 html.js:not(.is-ready) body .site-header,

@@ -2,7 +2,7 @@
    Existing anchors are intentionally retained for bookmarks. */
 .page-home .writing-shelf-heading h2 { margin-top:0; }
 
-/* The selected cover must clear the other spines in actual 3D space (home.js).
+/* The selected cover must clear the other spines in actual 3D space.
    These are the outer 2D layers; the books retain a single 3D rendering context. */
 .newsletter-bookshelf.is-enhanced .bookshelf__stage { isolation:isolate; }
 .newsletter-bookshelf.is-enhanced .bookshelf__books { z-index:2; transform-style:preserve-3d; }
@@ -11,7 +11,7 @@
 
 /* No orange scroll transition on the experiments. The closing manifesto keeps
    its own orange surface, rather than tinting all previous sections. */
-.page-home #main > #vibes { background-color:#e4dfd2 !important; }
+.page-home #main > #vibes { background-color:#ffd37d !important; }
 .page-home #main > #manifesto { background-color:var(--orange) !important; }
 
 /* A real, sanitized two-fold capture is optional. Without it the existing,
@@ -31,4 +31,88 @@
 }
 @media (prefers-reduced-motion:reduce) {
   .cashflow-preview__image { will-change:auto; }
+}
+
+
+/* Editorial polish, using the existing portfolio identity.
+   Workflow: unslop by Damir Sokolovsky (@heydamir), CC BY 4.0.
+   https://heydamir.design/unslop */
+:root {
+  --polish-ease:cubic-bezier(.22,1,.36,1);
+  --polish-feedback:160ms;
+  --polish-enter:220ms;
+}
+
+html body .site-header.site-header--floating .site-header__combo-pill {
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+html body:not(.menu-open) .site-header.site-header--floating .site-header__combo-pill {
+  background:var(--earth-limestone)!important;
+  border-color:rgba(41,46,38,.1)!important;
+  box-shadow:0 4px 16px rgba(0,0,0,.06)!important;
+}
+.page-resume #main { --line:rgba(41,46,38,.1); }
+
+html body.page-resume #main :is(a,button) svg,
+html body #vibes .tool-study__visit svg {
+  width:18px;height:18px;flex:0 0 18px;
+  stroke-width:1.5;
+}
+html body.page-resume #main :is(.cv-download,.cv-work-link,.cv-index__pdf),
+html body #vibes :is(.tool-study__visit,.tool-study__details) { gap:8px; }
+html body #vibes .tool-study__details>span {
+  width:24px;height:24px;font-size:18px;border-color:var(--line);
+}
+
+html body.page-home :is(#work-title,#writing-title,#vibes-title,#beyond-title),
+html body #main :is(.agent-hero-v72__title,.agent-section-heading,.decision-card-wide-v70__title,.before-after__headline,.architecture-shift-v70__title),
+html body.page-case-agent #main :is(.h2,.h3),
+html body.page-case-reports #main .mr-heading h2,
+html body.page-resume #main :is(h1,h2,h3) { letter-spacing:-.03em!important; }
+html body.page-resume #main h4 { letter-spacing:0!important; }
+html body #contact.site-footer--v108 .eyebrow {
+  font-size:12px!important;letter-spacing:0!important;text-transform:none!important;
+  color:var(--earth-on-dark-muted)!important;
+}
+#top.hero .mouse,#top.hero .pause {
+  font-size:12px;font-weight:500;letter-spacing:0;color:var(--earth-secondary);opacity:1;
+}
+@media(max-width:680px) {
+  html body.page-home :is(#work-title,#writing-title,#vibes-title,#beyond-title),
+  html body #main :is(.agent-hero-v72__title,.agent-section-heading,.decision-card-wide-v70__title,.before-after__headline,.architecture-shift-v70__title),
+  html body.page-case-agent #main :is(.h2,.h3),
+  html body.page-case-reports #main .mr-heading h2,
+  html body.page-resume #main :is(h1,h2,h3) { letter-spacing:-.02em!important; }
+}
+
+#vibes.tools-studies-v132 .tool-study__actions { flex-wrap:wrap;row-gap:8px; }
+#beyond .beyond-work__caption { flex-wrap:wrap; }
+#top.hero .pause { min-height:44px;box-sizing:border-box;padding:8px 12px; }
+
+#writing .filters { gap:8px;flex-wrap:wrap; }
+#writing .filters button { min-height:44px;padding-inline:16px;border-radius:8px;font-size:13px; }
+html body :is(.tools-btn,.cv-download,.cv-index__links a) { border-radius:8px; }
+html body #vibes .tool-study__details { border-radius:8px; }
+#top.hero svg text, .pitch-metric strong, .impact-card__number,
+.page-resume .cv-dates, #writing .meta { font-variant-numeric:tabular-nums; }
+
+#top.hero .mouse .wheel { animation:none;transform:translateY(4px); }
+#top.hero.in .who>* {
+  transition:opacity 400ms var(--polish-ease),transform 400ms var(--polish-ease);
+}
+html body :is(.filters button,.tools-btn,.cv-download,.cv-index__links a,.tool-study__visit,.tool-study__details) {
+  transition:color var(--polish-feedback) var(--polish-ease),background-color var(--polish-feedback) var(--polish-ease),border-color var(--polish-feedback) var(--polish-ease),transform var(--polish-feedback) var(--polish-ease);
+}
+#vibes.tools-studies-v132 .tool-poster .tool-poster__key { transition:translate 160ms var(--polish-ease); }
+#vibes.tools-studies-v132 .tool-poster:is(:hover,:focus-within) .tool-poster__key:nth-child(2),
+#vibes.tools-studies-v132 .tool-poster:is(:hover,:focus-within) .tool-poster__key:nth-child(3) {
+  translate:0 -2px;box-shadow:5px 5px 0 rgba(0,0,0,.2);
+}
+#vibes.tools-studies-v132 .tool-study__details:hover>span { rotate:none;background:var(--earth-sage); }
+#beyond.beyond-work--enhanced .beyond-work__more { transition:none; }
+@media(prefers-reduced-motion:reduce) {
+  html body :is(.filters button,.tools-btn,.cv-download,.cv-index__links a,.tool-study__visit,.tool-study__details),
+  #top.hero.in .who>*,#vibes.tools-studies-v132 .tool-poster .tool-poster__key { transition:none; }
+  #vibes.tools-studies-v132 .tool-poster:is(:hover,:focus-within) .tool-poster__key { translate:none; }
 }

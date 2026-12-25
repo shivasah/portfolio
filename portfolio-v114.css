@@ -79,11 +79,11 @@ body.page-home #work .flip-card__link{
   grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
 }
 body.page-home #work .flip-card--agent .flip-card__link,
-body.page-home #work .flip-card--agent .flip-card__media{background:#e4dfd2}
+body.page-home #work .flip-card--agent .flip-card__media{background:#ffd37d}
 body.page-home #work .flip-card--reports .flip-card__link,
-body.page-home #work .flip-card--reports .flip-card__media{background:#e4dfd2}
+body.page-home #work .flip-card--reports .flip-card__media{background:#ffd37d}
 body.page-home #work .flip-card--domain .flip-card__link,
-body.page-home #work .flip-card--domain .flip-card__media{background:#e4dfd2}
+body.page-home #work .flip-card--domain .flip-card__media{background:#ffd37d}
 body.page-home #work .flip-card__media{
   display:flex;align-items:center;justify-content:flex-end;
   padding:clamp(18px,2.5vw,30px) clamp(14px,2vw,24px) clamp(18px,2.5vw,30px) 0;
@@ -168,7 +168,7 @@ body.page-home #work .flip-card--domain .flip-card__link--locked .flip-card__med
 
 /* QuickBooks Cashflow: same paper-backed, locked artwork treatment as other private cases. */
 body.page-home #work .flip-card--cashflow .flip-card__link,
-body.page-home #work .flip-card--cashflow .flip-card__media { background: #e4dfd2; }
+body.page-home #work .flip-card--cashflow .flip-card__media { background: #ffd37d; }
 body.page-home #work .flip-card--cashflow .flip-card__link--locked .flip-card__media img { filter: none; }
 @media (min-width:621px) and (min-height:501px) {
   body.page-home #work .flip-card--cashflow .flip-card__media img {

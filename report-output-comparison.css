@@ -3,7 +3,7 @@
    also render correctly with JavaScript disabled. */
 #output-comparison {
   --mrc-toolbar-h: 72px;
-  --mrc-report-font: "Nunito Sans", "Avenir Next", Avenir, Helvetica, Arial, sans-serif;
+  --mrc-report-font: var(--studio-font);
   position: relative;
   display: block;
   min-height: 100vh;
@@ -35,7 +35,7 @@
 #output-comparison .mrc-sheet {position:relative;width:100%;aspect-ratio:714/1010;overflow:hidden;border-radius:5px;background:#fff;box-shadow:0 1px 0 #2324280f,0 12px 28px #23242812;flex:none}
 #output-comparison .mrc-page-stage {display:block;width:100%;height:100%;max-width:none;isolation:isolate}
 #output-comparison .mrc-page-html {width:714px;height:1010px;position:relative;box-sizing:border-box}
-#output-comparison .mrc-pg {position:relative;width:714px;height:1010px;margin:0;overflow:hidden;box-sizing:border-box;font:400 16px/normal Arial,Helvetica,sans-serif;letter-spacing:normal;word-spacing:normal;text-align:left;text-transform:none;isolation:isolate}
+#output-comparison .mrc-pg {position:relative;width:714px;height:1010px;margin:0;overflow:hidden;box-sizing:border-box;font:400 16px/normal Arial,var(--studio-font);letter-spacing:normal;word-spacing:normal;text-align:left;text-transform:none;isolation:isolate}
 #output-comparison .mrc-pg * {box-sizing:border-box}
 #output-comparison .mrc-pg :is(h1,h2,h3,h4,h5,h6) {max-width:none;text-wrap:wrap;letter-spacing:normal}
 #output-comparison .mrc-pg :is(p,ul,ol) {max-width:none}
@@ -105,7 +105,7 @@ body.mrc-modal-open {overflow:hidden!important}
 }
 /* Supplied report-document typography and styling, scoped to this component. */
 
-#output-comparison .mrc-L{font-family:Arial,Helvetica,sans-serif;color:#000;background:#fff}
+#output-comparison .mrc-L{font-family: var(--studio-font);color:#000;background:#fff}
 #output-comparison .mrc-L .mrc-band{position:absolute;left:0;right:0;top:0;height:194px;background:#1d4a7e;color:#fff;padding:40px 48px}
 #output-comparison .mrc-L .mrc-band h1{font:400 30px/1.2 Arial,sans-serif;margin:0 0 22px}
 #output-comparison .mrc-L .mrc-band p{font:400 19px/1.45 Arial,sans-serif;margin:0}
@@ -120,7 +120,7 @@ body.mrc-modal-open {overflow:hidden!important}
 #output-comparison .mrc-L .mrc-grand td{border-top:1px solid #000;border-bottom:3px double #000}
 
 
-#output-comparison .mrc-M{font-family:"Nunito Sans","Avenir Next",Avenir,Helvetica,Arial,sans-serif;color:#2b2e33;background:#fff}
+#output-comparison .mrc-M{font-family: var(--studio-font);color:#1b0803;background:#fff}
 #output-comparison .mrc-M h2{position:absolute;left:44px;top:72px;margin:0;font:400 30px/1.2 var(--mrc-report-font);color:#2c3e57;letter-spacing:-.01em}
 #output-comparison .mrc-M .mrc-rule{position:absolute;left:44px;right:44px;top:122px;border-top:1.5px solid #b9cbe0}
 #output-comparison .mrc-M .mrc-foot{position:absolute;left:24px;right:24px;bottom:16px;border-top:1px solid #c9d6e6;padding-top:8px;display:flex;justify-content:space-between;font:400 10px/1 Arial,sans-serif;color:#555}
@@ -129,14 +129,14 @@ body.mrc-modal-open {overflow:hidden!important}
 #output-comparison .mrc-M p,
 #output-comparison .mrc-M li{font-size:13.5px;line-height:1.62}
 #output-comparison .mrc-M .mrc-card{border:1px solid #cfd6de;border-radius:10px;padding:16px 18px;background:#fff}
-#output-comparison .mrc-M .mrc-card h4{margin:0;font:600 13px/1.3 var(--mrc-report-font);color:#2b2e33}
-#output-comparison .mrc-M .mrc-big{font:300 40px/1.1 var(--mrc-report-font);text-align:center;margin:20px 0 8px;color:#2b2e33;letter-spacing:-.01em}
+#output-comparison .mrc-M .mrc-card h4{margin:0;font:600 13px/1.3 var(--mrc-report-font);color:#1b0803}
+#output-comparison .mrc-M .mrc-big{font:300 40px/1.1 var(--mrc-report-font);text-align:center;margin:20px 0 8px;color:#1b0803;letter-spacing:-.01em}
 #output-comparison .mrc-M .mrc-delta{text-align:center;font-size:13px;color:#555}
 #output-comparison .mrc-M .mrc-up{color:#1f9d3a;font-weight:700}#output-comparison .mrc-M .mrc-warn{color:#f08a17;font-weight:700}
 #output-comparison .mrc-M table{border-collapse:collapse;width:100%}
 #output-comparison .mrc-kpi td,
 #output-comparison .mrc-kpi th{font-size:11px;padding:7px 6px;text-align:right;white-space:nowrap}
-#output-comparison .mrc-kpi th{font-weight:700;color:#2b2e33}
+#output-comparison .mrc-kpi th{font-weight:700;color:#1b0803}
 #output-comparison .mrc-kpi td:first-child,
 #output-comparison .mrc-kpi th:first-child{text-align:left}
 #output-comparison .mrc-kpi .mrc-grp td{background:#f3f5f8;font-weight:700;text-align:left}
@@ -145,7 +145,7 @@ body.mrc-modal-open {overflow:hidden!important}
 #output-comparison .mrc-ar{display:inline-block;width:12px;font-weight:800}
 #output-comparison .mrc-ar.mrc-g{color:#1f9d3a}#output-comparison .mrc-ar.mrc-r{color:#d6331f}
 #output-comparison .mrc-pl td,
-#output-comparison .mrc-pl th{font-size:10.5px;padding:4.5px 8px;text-align:right;white-space:nowrap;border-bottom:1px solid #edf0f3}
+#output-comparison .mrc-pl th{font-size:10.5px;padding:4.5px 8px;text-align:right;white-space:nowrap;border-bottom:1px solid #f9f7f0}
 #output-comparison .mrc-pl td:first-child,
 #output-comparison .mrc-pl th:first-child{text-align:left;white-space:normal}
 #output-comparison .mrc-pl .mrc-h td{background:#eef6f1}

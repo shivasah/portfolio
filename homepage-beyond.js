@@ -18,10 +18,10 @@
   let selected = null;
   const view = section.querySelector('.beyond-work__view');
   let width = 1, height = 1, cardWidth = 200;
-  let rotation = 0, velocity = 0.0016;
+  let rotation = 0, velocity = 0;
   let mx = 0, my = 0, targetX = 0, targetY = 0;
   let raf = 0, last = 0, time = 0, drag = null, suppressClick = false;
-  const baseVelocity = 0.0016;
+  const baseVelocity = 0; // Movement starts only with a deliberate drag.
   const heights = [-0.68,0.52,-0.12,0.66,-0.62,0.28,-0.34,0.72,-0.72,0.08];
   const depths = [1,0.86,1.04,0.92,1.02,0.82,0.98,0.94,1.0,0.88];
   const cards = nodes.map((el, i) => ({
@@ -95,11 +95,7 @@
   });
   section.addEventListener('pointermove',event=>{
     if(reduced) return;
-    if(event.pointerType==='mouse'&&!paused) {
-      const r=section.getBoundingClientRect();
-      targetX=(event.clientX-r.left)/r.width-.5;
-      targetY=(event.clientY-r.top)/r.height-.5;
-    }
+
     if(drag && event.pointerId===drag.id) {
       const dx=event.clientX-drag.startX, dy=event.clientY-drag.startY;
       if(!drag.axis && Math.hypot(dx,dy)>6) {
@@ -157,11 +153,11 @@
     if(!active()) {last=0;return;}
     const dt=last?Math.min(.05,(now-last)/1000):1/60;
     last=now;
-    if(!paused&&!selected) time+=dt;
+    // No idle orbit, bobbing, or pointer parallax.
     mx+=(targetX-mx)*ease(.06,dt);my+=(targetY-my)*ease(.06,dt);
     if(!drag) {
       if(paused||selected) velocity=0;
-      else velocity+=(baseVelocity-velocity)*ease(.03,dt);
+      else { velocity+=(baseVelocity-velocity)*ease(.15,dt); if(Math.abs(velocity)<.0001) velocity=0; }
       rotation+=velocity*dt*60;
     }
     const flat = 1 - Math.max(...cards.map(c => c.pick));
@@ -170,14 +166,14 @@
     let settling=Math.abs(mx-targetX)+Math.abs(my-targetY)>.0003;
     cards.forEach(card=>{
       const a=card.angle+rotation, sine=Math.sin(a), cosine=Math.cos(a);
-      const bob=Math.sin(time*.9+card.bob)*10,sway=Math.sin(time*.6+card.spin);
+      const bob=0,sway=0;
       let x=sine*rx*card.depth, z=cosine*rz*card.depth-60, y=card.y*ry+bob;
       const over=card.over&&!selected?1:0, pick=selected===card?1:0;
       card.hover+=(over-card.hover)*ease(.15,dt);
       card.pick+=(pick-card.pick)*ease(.12,dt);
       if(Math.abs(pick-card.pick)+Math.abs(over-card.hover)>.001) settling=true;
       const f=card.pick,k=card.hover;
-      z+=k*70;
+      z+=k*2;
       const focusZ = Math.min(500, width * .5);
       x*=1-f;
       const viewTop=view.getBoundingClientRect().top;
@@ -199,11 +195,11 @@
       const restScale = cardWidth / nativeWidth;
       const pickScale = restScale + (fit - restScale) * f;
       const turnY=(-sine*16+sway*6)*(1-f)*(1-k*.7);
-      const turnX=Math.sin(time*.7+card.bob)*5*(1-f)*(1-k);
-      const turnZ=Math.cos(time*.5+card.spin)*4*(1-f)*(1-k);
+      const turnX=0;
+      const turnZ=Math.cos(card.spin)*2*(1-f)*(1-k);
       let haze=z>=0?0:Math.min(.5,(-z/rz)*.55);
       if(selected&&selected!==card) haze=Math.max(haze,.62);
-      card.el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,${z.toFixed(1)}px) rotateY(${turnY.toFixed(2)}deg) rotateX(${turnX.toFixed(2)}deg) rotateZ(${turnZ.toFixed(2)}deg) scale(${(pickScale+k*.04).toFixed(3)})`;
+      card.el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,${z.toFixed(1)}px) rotateY(${turnY.toFixed(2)}deg) rotateX(${turnX.toFixed(2)}deg) rotateZ(${turnZ.toFixed(2)}deg) scale(${pickScale.toFixed(3)})`;
       card.el.style.setProperty('--haze',haze.toFixed(3));
       card.el.style.zIndex=String(Math.round(z+2000));
       if(selected===card){
@@ -212,7 +208,7 @@
       }
     });
     // A paused/picked-up scene sleeps after the last transition has settled.
-    if((!paused&&!selected)||drag||settling) ensure();
+    if(Math.abs(velocity)>.0001||drag||settling) ensure();
     else last=0;
   }
   if('IntersectionObserver' in window) {

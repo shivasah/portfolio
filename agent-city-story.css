@@ -3,8 +3,10 @@
 body.page-case-agent #main { overflow-x: clip; }
 
 /* V85 - immersive city analogy. Only this section is affected.
-   Cabinet Grotesk / Syne and the existing pill styling are inherited. */
+   Locally hosted Inter and the shared forest / mint palette. */
 body.page-case-agent .agent-city-story {
+  --paper:#f9f7f0; --ink:#1b0803; --ink-soft:#52665b; --orange:#1b0803;
+  --font-display: var(--studio-font); --font-body: var(--studio-font);
   position: relative;
   width: 100%;
   padding-block: clamp(80px, 10svh, 140px);
@@ -24,7 +26,7 @@ body.page-case-agent .agent-city-story {
 .agent-city-story__panel h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(36px, 3.8vw, 56px);
   line-height: 1.06;
   letter-spacing: -.04em;
@@ -47,7 +49,7 @@ body.page-case-agent .agent-city-story {
 }
 
 /* One pin, four scroll-controlled beats, then a live closing tableau. */
-body.page-case-agent #background.agent-city-story.is-enhanced:not(.is-reduced) {
+body.page-case-agent #city-story.agent-city-story.is-enhanced:not(.is-reduced) {
   height: 650vh;
   height: 650svh;
   padding: 0 !important;
@@ -87,7 +89,7 @@ body.page-case-agent #background.agent-city-story.is-enhanced:not(.is-reduced) {
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(90deg, var(--paper) 0%, rgba(243,240,231,.97) 24%, rgba(243,240,231,.84) 33%, rgba(243,240,231,.18) 49%, rgba(243,240,231,0) 60%);
+  background: linear-gradient(90deg, var(--paper) 0%, rgba(251,252,250,.97) 24%, rgba(251,252,250,.84) 33%, rgba(251,252,250,.18) 49%, rgba(251,252,250,0) 60%);
 }
 .agent-city-story.is-enhanced:not(.is-reduced) .agent-city-story__layout {
   height: 100%;
@@ -140,7 +142,7 @@ body.page-case-agent #background.agent-city-story.is-enhanced:not(.is-reduced) {
   flex: 1;
   height: 2px;
   overflow: hidden;
-  background: rgba(41,46,38,.15);
+  background: rgba(20,44,36,.15);
 }
 .agent-city-story__progress i::after {
   content: '';
@@ -187,7 +189,7 @@ body.page-case-agent #background.agent-city-story.is-enhanced:not(.is-reduced) {
   .agent-city-story.is-enhanced:not(.is-reduced) .agent-city-story__overlays { width: min(100%, 530px); height: 235px; }
   .agent-city-story.is-enhanced:not(.is-reduced) .agent-city-story__panel { justify-content: flex-start; }
   .agent-city-story.is-enhanced:not(.is-reduced) .agent-city-story__shade {
-    background: linear-gradient(180deg, var(--paper) 0%, rgba(243,240,231,.96) 24%, rgba(243,240,231,.90) 34%, rgba(243,240,231,.14) 49%, rgba(243,240,231,0) 60%);
+    background: linear-gradient(180deg, var(--paper) 0%, rgba(251,252,250,.96) 24%, rgba(251,252,250,.90) 34%, rgba(251,252,250,.14) 49%, rgba(251,252,250,0) 60%);
   }
   .agent-city-story.is-enhanced:not(.is-reduced) .agent-city-story__footer { bottom: max(20px, env(safe-area-inset-bottom, 0px)); gap: 10px; }
   .agent-city-story__progress { width: 52px; gap: 4px; }

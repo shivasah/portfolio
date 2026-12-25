@@ -87,9 +87,9 @@ body.page-case-agent .validation-change-sticky-v75 .validation-change-log{positi
 @media(max-width:760px){body.page-case-agent .validation-change-sticky-v75{min-height:auto}body.page-case-agent .validation-change-sticky-v75 .validation-change-log{position:relative!important;top:auto}}
 
 /* Final screen to Decision 5 is one uninterrupted black field. */
-body.page-case-agent #solution{margin:0!important;background:#08070c!important}
-body.page-case-agent #decision-background{margin:0!important;background:#08070c!important;padding-block:clamp(94px,12vh,150px)!important;position:relative}
-body.page-case-agent #decision-background::before{content:'';position:absolute;left:0;right:0;top:-3px;height:4px;background:#08070c}
+body.page-case-agent #solution{margin:0!important;background:#322725!important}
+body.page-case-agent #decision-background{margin:0!important;background:#322725!important;padding-block:clamp(94px,12vh,150px)!important;position:relative}
+body.page-case-agent #decision-background::before{content:'';position:absolute;left:0;right:0;top:-3px;height:4px;background:#322725}
 
 /* Impact card content uses the full vertical rhythm rather than bunching at the top. */
 body.page-case-agent #impact .impact-card{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:24px!important;padding:28px!important}
@@ -101,7 +101,7 @@ body.page-case-agent #impact .impact-grid--efficiency .impact-card>div{display:f
 body.page-case-agent #impact .impact-grid--efficiency .impact-card__foot{margin-top:auto!important;padding-top:18px}
 
 /* COP chapter: edge-to-edge screen on an uninterrupted black field. */
-body.page-case-agent #architecture-shift{background:#08070c!important;color:var(--paper)!important;padding:clamp(96px,12vh,150px) 0 0!important;overflow:hidden}
+body.page-case-agent #architecture-shift{background:#322725!important;color:var(--paper)!important;padding:clamp(96px,12vh,150px) 0 0!important;overflow:hidden}
 body.page-case-agent #architecture-shift .architecture-shift-v70__grid{width:100%!important;max-width:none!important;padding:0!important;display:block!important}
 body.page-case-agent #architecture-shift .architecture-shift-v70__copy{width:min(1420px,calc(100% - 48px));margin:0 auto clamp(50px,7vh,84px)!important;padding:0!important;display:grid!important;grid-template-columns:1fr 1fr!important;gap:clamp(32px,5vw,80px)!important}
 body.page-case-agent #architecture-shift .architecture-shift-v70__media{width:100vw!important;max-width:none!important;margin:0!important;overflow:hidden!important}

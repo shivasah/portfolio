@@ -70,7 +70,7 @@
   const labels = ['Application monitoring home','Agent Management inventory',
     'Agents selected for a bulk action','Java agent selected','Hosts uploaded and mapped',
     'Shared agent attributes','Installation completed','Application dashboard'];
-  let layers = {}, cursor, inner, rip, ripF, progG, progFill, progText;
+  let layers = {}, cursor, inner, cursorLabel, rip, ripF, progG, progFill, progText;
   let shown = new Set(), ready = false, raf = 0, last = 0, inView = false;
   let wanted = 0, displayed = 0, current = -1;
 
@@ -115,8 +115,10 @@
       if (d >= 0 && d < 0.18) sc = 1 - 0.18 * Math.sin(d / 0.18 * Math.PI);
       if (d >= 0 && d < 0.55) { const u = d / 0.55; rr = 4 + 20 * (1 - Math.pow(1 - u, 3)); ro = 0.75 * (1 - u); }
     }
-    cursor.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(1.15)`);
+    const pointerScale=Math.min(3.5,Math.max(.5,11/(18*(stage.getBoundingClientRect().width/1457))));
+    cursor.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${pointerScale.toFixed(3)})`);
     inner.setAttribute('transform', `scale(${sc.toFixed(3)})`);
+    cursorLabel?.setAttribute('transform', `translate(${x+102*pointerScale>1457?-92:20} ${y+68*pointerScale>955?-42:34})`);
     for (const [el, o] of [[rip, ro], [ripF, ro * 0.22]]) { el.setAttribute('cx', x); el.setAttribute('cy', y); el.setAttribute('r', rr.toFixed(2)); el.setAttribute('opacity', o.toFixed(3)); }
     stage.dataset.state = st.k;
     stage.dataset.time = time.toFixed(3);
@@ -141,6 +143,7 @@
     const sub = index === descriptions.length - 1 && progress >= 1 ? 1 : scaled - index;
     const time = bounds[index] + (bounds[index+1] - bounds[index]) * sub;
     if (reduce.matches) {
+      cursor.style.display='none';
       // Readable resting states only: no cursor movement, crossfades or scrubbing.
       for (const key of shown) {
         layers[key].style.opacity = '0'; layers[key].style.visibility = 'hidden';
@@ -151,7 +154,7 @@
       progG.style.display = 'none';
       stage.dataset.state = stills[index];
       stage.dataset.time = time.toFixed(3);
-    } else render(time);
+    } else {cursor.style.display='';render(time);}
     setStep(index);
     marks.forEach((mark,i) => mark.style.setProperty('--progress', clamp(scaled-i).toFixed(3)));
     flow.dataset.installProgress = progress.toFixed(4);
@@ -171,7 +174,7 @@
     stage.appendChild(template.content.cloneNode(true));
     stage.querySelectorAll('.agent-install-layer').forEach(el => { layers[el.dataset.k] = el; });
     const get = id => stage.querySelector(`#aif-${id}`);
-    cursor = get('cursor'); inner = get('cursorInner');
+    cursor = get('cursor'); inner = get('cursorInner'); cursorLabel = get('cursor-label');
     rip = get('ripple'); ripF = get('rippleFill');
     progG = get('prog'); progFill = get('progFill'); progText = get('progText');
     if (!cursor || !inner || !rip || !ripF || !progG || !progFill || !progText ||

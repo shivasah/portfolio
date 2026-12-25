@@ -3,7 +3,7 @@
  */
 html body.page-home #main{background:var(--paper)!important;transition:none!important;}
 html body.page-home #main > :is(#top,#intro,#work){background:var(--paper)!important;transition-property:none!important;}
-html body.page-home #main > :is(#writing,#vibes){background:#e4dfd2!important;transition-property:none!important;}
+html body.page-home #main > :is(#writing,#vibes){background:#ffd37d!important;transition-property:none!important;}
 html body.page-home #main > #beyond{background:var(--beyond-bg)!important;transition-property:none!important;}
 html body.page-home #main > #manifesto{background:var(--orange)!important;transition-property:none!important;}
 html body.page-home #main > .bg-transition-breath{display:none!important;}
@@ -46,7 +46,7 @@ html body.page-case-agent #agent-lifecycle .case-disclosure-slot{
 }
 html body.page-case-agent #agent-lifecycle details.lifecycle-why.case-disclosure{
  overflow:visible!important;border:1px solid rgba(41,46,38,.35)!important;
- border-radius:12px!important;background:#e4dfd2!important;
+ border-radius:12px!important;background:#ffd37d!important;
  box-shadow:none!important;clip-path:none!important;mask-image:none!important;
 }
 html body.page-case-agent #agent-lifecycle details.case-disclosure > summary{
