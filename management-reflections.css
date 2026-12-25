@@ -1,0 +1,78 @@
+/* An open editorial spread: the supplied artwork and each lesson share a row. */
+.page-case-reports #learning {
+  --ink: #1b0803;
+  --accent: var(--accent-green, #ffd37d);
+  container-type: inline-size;
+}
+.page-case-reports #learning .agent-learning-heading {
+  margin-bottom: clamp(44px, 6vw, 80px);
+}
+.page-case-reports #learning .agent-section-heading {
+  max-width: 19ch;
+}
+.mr-reflections-list {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+.mr-reflection {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 6cqw, 88px);
+  padding-block: 44px;
+  border-top: 1px solid #1b080325;
+}
+.mr-reflection:first-child { padding-top: 12px; border-top: 0; }
+.mr-reflection:last-child { padding-bottom: 0; }
+.mr-reflection__art {
+  display: block;
+  justify-self: center;
+  width: min(100%, 330px);
+  aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.mr-reflection__drawing {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mr-reflection__copy { max-width: 39ch; }
+.page-case-reports #learning .mr-reflection h3 {
+  margin: 0 0 20px;
+  max-width: 19ch;
+  font:600 clamp(28px, 3.2cqw, 42px)/1.1 var(--studio-font);
+  letter-spacing: -.045em;
+  color: #1b0803;
+  text-wrap: balance;
+}
+.page-case-reports #learning .mr-reflection p {
+  margin: 0;
+  font:400 clamp(16px, 1.65cqw, 19px)/1.65 var(--studio-font);
+  color: #6d625c;
+  text-wrap: pretty;
+}
+.mr-reflection:nth-child(even) .mr-reflection__art { grid-column: 2; grid-row: 1; }
+.mr-reflection:nth-child(even) .mr-reflection__copy { grid-column: 1; grid-row: 1; justify-self: end; }
+/* Use the actual reading-column width, including inside the case-study drawer. */
+@container (max-width: 650px) {
+  .mr-reflection {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-block: 36px;
+  }
+  .mr-reflection__art { width: min(76%, 260px); justify-self: start; }
+  .mr-reflection__copy { max-width: 40ch; }
+  .mr-reflection:nth-child(even) .mr-reflection__art { grid-column: 1; grid-row: auto; justify-self: end; }
+  .mr-reflection:nth-child(even) .mr-reflection__copy { grid-column: 1; grid-row: auto; justify-self: start; }
+  .page-case-reports #learning .mr-reflection h3 { font-size: clamp(26px, 6.5cqw, 34px); }
+}
+@media (prefers-reduced-motion: reduce), print {
+  .mr-reflection__drawing { opacity: 1 !important; visibility: visible !important; transform: none !important; }
+}

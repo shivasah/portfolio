@@ -1,0 +1,109 @@
+/* Shared summary layout. Keep the supplied 500px GIF at or below native size. */
+html body.page-case #pitch.glance-summary {
+  padding-bottom: clamp(88px, 9vw, 140px) !important;
+}
+html body.page-case #pitch .glance-intro {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 28px clamp(36px, 5vw, 80px);
+  width: 100%;
+  max-width: none;
+}
+html body.page-case #pitch .glance-intro > h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+html body.page-case #pitch .glance-intro > h3 {
+  max-width: 26ch;
+  margin: 0;
+  font: 600 clamp(28px, 2.8vw, 40px)/1.14 var(--font-body, sans-serif) !important;
+  letter-spacing: -.04em;
+}
+html body.page-case #pitch .glance-intro > .copy {
+  align-self: center;
+  margin: 0;
+  max-width: 60ch;
+  font: 400 18px/1.55 var(--font-body, sans-serif) !important;
+  color: var(--folio-ink, #1b0803);
+}
+.glance-body {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(36px, 5vw, 80px);
+  margin-top: clamp(32px, 4vw, 56px);
+}
+.glance-animation {
+  width: min(100%, 500px);
+  margin: 0;
+  justify-self: center;
+}
+.glance-animation picture { display: block; }
+.glance-animation img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.glance-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+html body.page-case #pitch .glance-fact {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: clamp(24px, 2.2vw, 32px);
+  border: 0;
+  border-radius: 20px;
+  background: #ffd37d;
+  color: #1b0803;
+  box-shadow: none;
+}
+html body.page-case #pitch .glance-fact:nth-child(2) { background: #f47f43; }
+html body.page-case #pitch .glance-fact:nth-child(3) { background: #77c69c; }
+html body.page-case #pitch .glance-fact:nth-child(4) { background: #9ed0ff; }
+html body.page-case #pitch .glance-fact > strong {
+  display: block;
+  margin: 0 0 16px;
+  font: 600 clamp(32px, 3vw, 44px)/1.08 var(--font-body, sans-serif);
+  letter-spacing: -.05em;
+  text-wrap: balance;
+}
+html body.page-case #pitch .glance-fact > b {
+  display: block;
+  margin: 0 0 8px;
+  font: 650 18px/1.3 var(--font-body, sans-serif);
+  letter-spacing: -.02em;
+}
+html body.page-case #pitch .glance-fact > span {
+  display: block;
+  font: 400 16px/1.45 var(--font-body, sans-serif);
+  color: #1b0803;
+}
+/* Three report metrics occupy the same compact area without an empty cell. */
+.glance-fact:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 1000px) {
+  .glance-body { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 28px; }
+  .glance-facts { gap: 14px; }
+  html body.page-case #pitch .glance-fact { padding: 22px; }
+  html body.page-case #pitch .glance-fact > strong { font-size: 32px; }
+}
+@media (max-width: 800px) {
+  html body.page-case #pitch .glance-intro { grid-template-columns: 1fr; gap: 24px; }
+  .glance-body { grid-template-columns: 1fr; gap: 32px; }
+  .glance-animation { width: min(100%, 420px); }
+}
+@media (max-width: 520px) {
+  .glance-facts { grid-template-columns: 1fr; gap: 14px; }
+  .glance-animation { width: min(100%, 360px); }
+  html body.page-case #pitch .glance-fact { padding: 24px; }
+  html body.page-case #pitch .glance-fact > strong { font-size: 36px; margin-bottom: 12px; }
+}

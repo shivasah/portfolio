@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teamwork — interactive SVG preview</title>
+  <style>
+    * { box-sizing:border-box; }
+    body { margin:0;background:#f4f2ed;color:#25251f;font:15px/1.5 system-ui,sans-serif; }
+    header { max-width:1400px;margin:auto;padding:24px 32px;display:flex;gap:24px;align-items:center;justify-content:space-between; }
+    h1 { font-size:20px;font-weight:600;letter-spacing:-.025em;margin:0; }
+    header p { color:#68685d;margin:3px 0 0;font-size:13px; }
+    a { color:inherit;text-underline-offset:4px;font-size:13px; }
+    main { min-height:calc(100svh - 104px);display:flex;justify-content:center;align-items:center;gap:48px;padding:0 32px 28px; }
+    .art { width:min(66vw,calc((100svh - 140px) * .7811));aspect-ratio:1791/2293;background:#fff;box-shadow:0 2px 5px #25251f05,0 20px 60px #25251f0c; }
+    iframe { width:100%;height:100%;display:block;border:0; }
+    aside { width:190px;flex-shrink:0; }
+    aside p { margin:0 0 18px;color:#68685d;font-size:13px; }
+    .controls { display:grid;gap:10px; }
+    button { display:flex;align-items:center;gap:10px;border:1px solid #d4d5ca;border-radius:8px;background:transparent;color:inherit;padding:13px 15px;font:inherit;text-align:left;cursor:pointer;transition:background .2s,border-color .2s; }
+    button::before { content:'';width:6px;height:6px;border-radius:50%;background:#90977c; }
+    button:hover,button[aria-pressed=true] { background:#e7eade;border-color:#afb59e; }
+    :focus-visible { outline:2px solid #536b3d;outline-offset:4px; }
+    small { display:block;color:#77786b;margin-top:20px;font-size:11px;line-height:1.6; }
+    @media(max-width:700px) {
+      header { padding:20px;align-items:start; }
+      main { flex-direction:column;gap:24px;padding:0 20px 32px; }
+      .art { width:min(100%,480px); }
+      aside { width:min(100%,480px); }
+      .controls { grid-template-columns:repeat(3,1fr);gap:8px; }
+      button { padding:12px 9px;font-size:12px;justify-content:center; }
+      button::before { display:none; }
+      small { margin-top:12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1>Teamwork</h1><p>Interactive SVG preview</p></div>
+    <a href="Teamwork_interactive.svg" target="_blank" rel="noopener">Open original SVG</a>
+  </header>
+  <main>
+    <div class="art"><iframe id="artwork" src="Teamwork_interactive.svg" title="Teamwork illustration with three interactive plants"></iframe></div>
+    <aside>
+      <p>Hover over a plant to make it sway. Or try the controls below.</p>
+      <div class="controls" aria-label="Animate a plant">
+        <button type="button" data-plant="left" aria-pressed="false">Left plant</button>
+        <button type="button" data-plant="tree" aria-pressed="false">Branching plant</button>
+        <button type="button" data-plant="sprig" aria-pressed="false">Small plant</button>
+      </div>
+      <small>Hover or focus to preview. Click to keep the motion playing; click again to stop. Reduced-motion preferences are respected.</small>
+    </aside>
+  </main>
+  <script>
+    const artwork = document.querySelector('#artwork');
+    const controls = [...document.querySelectorAll('[data-plant]')];
+    const states = new Map(controls.map(button => [button, {hover:false, focus:false, pinned:false}]));
+    let svgDocument;
+    function update(button) {
+      const state = states.get(button);
+      svgDocument?.querySelector('.plant.' + button.dataset.plant)?.classList.toggle('preview-active',state.hover || state.focus || state.pinned);
+      button.setAttribute('aria-pressed',String(state.pinned));
+    }
+    function preparePreview() {
+      svgDocument = artwork.contentDocument;
+      if (!svgDocument?.documentElement || svgDocument.querySelector('#preview-controls')) return;
+      const ns = 'http://www.w3.org/2000/svg';
+      const style = svgDocument.createElementNS(ns,'style');
+      style.id = 'preview-controls';
+      style.textContent = '.left.preview-active{animation:sway-left 5.8s ease-in-out infinite}.tree.preview-active{animation:sway-tree 6.4s ease-in-out infinite}.sprig.preview-active{animation:sway-sprig 5.2s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.plant.preview-active{animation:none!important}}';
+      svgDocument.documentElement.append(style);
+      // The source disables pointer events on its images. Give each plant an
+      // invisible hit area based on that image layer's nontransparent bounds.
+      // These additions exist only in this preview document, never in the file.
+      const bounds = {left:[0,1185,429,693],tree:[206,798,544,1080],sprig:[733,1185,338,684]};
+      for (const [name,box] of Object.entries(bounds)) {
+        const target = svgDocument.createElementNS(ns,'rect');
+        ['x','y','width','height'].forEach((key,index) => target.setAttribute(key,box[index]));
+        target.setAttribute('fill','transparent');
+        target.setAttribute('pointer-events','all');
+        target.setAttribute('aria-hidden','true');
+        svgDocument.querySelector('.plant.' + name).prepend(target);
+      }
+      controls.forEach(update);
+    }
+    artwork.addEventListener('load',preparePreview);
+    controls.forEach(button => {
+      const state = states.get(button);
+      button.addEventListener('mouseenter',() => {state.hover=true;update(button);});
+      button.addEventListener('mouseleave',() => {state.hover=false;update(button);});
+      button.addEventListener('focus',() => {state.focus=true;update(button);});
+      button.addEventListener('blur',() => {state.focus=false;update(button);});
+      button.addEventListener('click',() => {
+        state.pinned=!state.pinned;
+        if (!state.pinned) {state.hover=false;state.focus=false;}
+        update(button);
+      });
+    });
+  </script>
+</body>
+</html>

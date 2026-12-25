@@ -1,0 +1,37 @@
+[
+  {
+    "key": "persona-emily",
+    "title": "Emily \u00b7 the accountant",
+    "changes": "A clearer grip and nib contact; a softened profile; fewer desk objects; source data and report content drawn on consistent planes.",
+    "before": "assets/before/persona-emily.svg",
+    "after": "assets/after/persona-emily.svg"
+  },
+  {
+    "key": "persona-james",
+    "title": "James \u00b7 the business owner",
+    "changes": "A supported report with its chart, lettering and holding hand grouped together; a calmer thinking gesture; separated clothing and furniture.",
+    "before": "assets/before/persona-james.svg",
+    "after": "assets/after/persona-james.svg"
+  },
+  {
+    "key": "dependable",
+    "title": "Make live data feel dependable",
+    "changes": "The same May ledger cell is shown in the magnifying lens. One clear paper turn replaces the ambiguous ribbon; the extra check badge is removed.",
+    "before": "assets/before/dependable.svg",
+    "after": "assets/after/dependable.svg"
+  },
+  {
+    "key": "authorship",
+    "title": "Keep authorship with the accountant",
+    "changes": "A connected grip and nib underline the retained passage. A small, legible corner fold replaces the decorative curl; the document has a deliberate reading order.",
+    "before": "assets/before/authorship.svg",
+    "after": "assets/after/authorship.svg"
+  },
+  {
+    "key": "listen-after-launch",
+    "title": "Listen after launch",
+    "changes": "The paper rises into the listening form. Feedback enters the recessed opening, then a revised passage appears. Unexplained rim arcs and the crowded check are removed.",
+    "before": "assets/before/listen-after-launch.svg",
+    "after": "assets/after/listen-after-launch.svg"
+  }
+]

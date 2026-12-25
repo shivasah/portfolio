@@ -1,0 +1,406 @@
+{
+  "revision": "Hand anatomy refinement, 2026-12-19",
+  "scope": {
+    "revisedIllustrations": 25,
+    "benchmarkFilesUnchanged": true,
+    "otherPageMarkupAndSVGsUnchanged": true
+  },
+  "repetition": {
+    "removedClonedHandInstances": 26,
+    "newHandScenes": 11,
+    "distinctGestureSilhouettes": 12,
+    "objectLedScenes": 14,
+    "distinctAccentPaths": 25
+  },
+  "material": {
+    "nativeVectorGeometry": true,
+    "embeddedBitmaps": 0,
+    "rasterNoiseFilters": 0,
+    "texture": "Irregular 2D grain clusters, sparse flakes, varied orientation and intact intervals; no repeated chain of centerline voids.",
+    "handWeight": "Anatomy transformed before contours are built. Hands use the same 6.2-unit optical outline setting as major objects, with 4.5-unit creases. Composition scale is compensated."
+  },
+  "structural": {
+    "all25Pass": true,
+    "uniqueIdsAcrossCollection": true,
+    "allLocalMaskAndClipReferencesResolve": true,
+    "nativeMasterBytes": 3386969
+  },
+  "renderedActivePoses": {
+    "count": 25,
+    "paintedPixelsOutsideCanvas": 0,
+    "results": [
+      {
+        "name": "open-report",
+        "bounds": [
+          77,
+          44,
+          527,
+          528
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "coverage",
+        "bounds": [
+          74,
+          58,
+          526,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "assistance",
+        "bounds": [
+          44,
+          70,
+          551,
+          528
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "direction",
+        "bounds": [
+          45,
+          42,
+          556,
+          551
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "shared-evidence",
+        "bounds": [
+          45,
+          87,
+          549,
+          516
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "authoring-rules",
+        "bounds": [
+          132,
+          43,
+          466,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "team",
+        "bounds": [
+          45,
+          112,
+          553,
+          474
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "assemble-evidence",
+        "bounds": [
+          109,
+          55,
+          498,
+          560
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "explain-change",
+        "bounds": [
+          110,
+          45,
+          509,
+          556
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "cadence",
+        "bounds": [
+          63,
+          45,
+          533,
+          554
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "section-breaks",
+        "bounds": [
+          39,
+          90,
+          559,
+          520
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "resolved-feedback",
+        "bounds": [
+          44,
+          85,
+          577,
+          515
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "rewrite",
+        "bounds": [
+          45,
+          103,
+          555,
+          497
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "pause-editing",
+        "bounds": [
+          50,
+          51,
+          551,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "restore-editing",
+        "bounds": [
+          84,
+          58,
+          514,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "report-period",
+        "bounds": [
+          45,
+          44,
+          556,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "date-conflicts",
+        "bounds": [
+          53,
+          44,
+          548,
+          549
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "section-starts",
+        "bounds": [
+          45,
+          72,
+          557,
+          521
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "keep-writing",
+        "bounds": [
+          53,
+          45,
+          549,
+          556
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "decision-tray",
+        "bounds": [
+          101,
+          53,
+          501,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "handoff",
+        "bounds": [
+          45,
+          62,
+          555,
+          539
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "growing-pages",
+        "bounds": [
+          71,
+          43,
+          528,
+          556
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "web-report",
+        "bounds": [
+          45,
+          106,
+          557,
+          495
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "shared-patterns",
+        "bounds": [
+          70,
+          95,
+          530,
+          556
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      },
+      {
+        "name": "report-review",
+        "bounds": [
+          55,
+          46,
+          545,
+          555
+        ],
+        "paintedPixelsOutsideCanvas": 0
+      }
+    ]
+  },
+  "restingAccentCoveragePercent": {
+    "open-report": 13.24,
+    "coverage": 13.94,
+    "assistance": 13.69,
+    "direction": 14.31,
+    "shared-evidence": 13.57,
+    "authoring-rules": 13.94,
+    "team": 12.7,
+    "assemble-evidence": 14.07,
+    "explain-change": 13.41,
+    "cadence": 14.02,
+    "section-breaks": 13.5,
+    "resolved-feedback": 13.91,
+    "rewrite": 13.67,
+    "pause-editing": 13.99,
+    "restore-editing": 13.68,
+    "report-period": 14.12,
+    "date-conflicts": 13.42,
+    "section-starts": 13.87,
+    "keep-writing": 14.04,
+    "decision-tray": 14.06,
+    "handoff": 14.01,
+    "growing-pages": 14.08,
+    "web-report": 13.43,
+    "shared-patterns": 13.21,
+    "report-review": 14.06
+  },
+  "chrome": {
+    "galleryCount": 25,
+    "pageCount": 25,
+    "distinctGestureInstances": 12,
+    "reviewedSizesPx": [
+      160,
+      224,
+      256
+    ],
+    "allReferencesAndNewArtworkUseSameSelectedSize": true,
+    "heldActiveRoots": 25,
+    "transformedParts": 53,
+    "reducedMotionTransforms": [
+      "none"
+    ],
+    "mintTestComputedAccent": "rgb(157, 221, 196)",
+    "pageKeyboardFocusActivatesCorrectIllustration": true,
+    "pointerExitAndBlurReturnAllPageSVGsToRest": true,
+    "pageConsoleErrorsObserved": []
+  },
+  "proofs": [
+    "browser-comparison.png",
+    "browser-small-comparison.png",
+    "page-preview.png",
+    "contact-sheet.png",
+    "family-comparison.png"
+  ],
+  "anatomyRevision": {
+    "changedScenes": [
+      "open-report",
+      "coverage",
+      "assistance",
+      "team",
+      "resolved-feedback",
+      "rewrite",
+      "restore-editing",
+      "date-conflicts",
+      "section-starts",
+      "handoff",
+      "shared-patterns"
+    ],
+    "distinctHandPoses": 12,
+    "otherScenesByteForByteUnchanged": 14,
+    "silhouetteChecks": [
+      {
+        "gesture": "string",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "place-tile",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "write",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "support-left",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "hook-right",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "press-roller",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "lift-lid",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "zipper",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "peel-page",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "cradle-roots",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "stamp",
+        "silhouetteSelfIntersections": 0
+      },
+      {
+        "gesture": "smooth-feedback",
+        "silhouetteSelfIntersections": 0
+      }
+    ],
+    "visualReview": "Enlarged pose studies, in-scene contact checks, browser comparison at 160, 224 and 256 px."
+  }
+}

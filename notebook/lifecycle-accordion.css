@@ -1,0 +1,25 @@
+/* Reference: user-provided annnimate-morphing-accordion.mp4. Original content. */
+.fan-why-slot{width:100%;min-width:0}
+html body #agent-lifecycle .fan-conclusion .lifecycle-accordion{width:100%;max-width:none;margin:0;border:0;color:#435c4e;text-align:left}
+html body #agent-lifecycle .lifecycle-accordion summary{display:flex;align-items:center;gap:14px;min-height:60px;margin:0;padding:18px 20px;border:0;border-radius:15px;background:#fff;color:#173e2f;font:600 16px/1.35 var(--studio-font);list-style:none;cursor:pointer;outline-offset:4px;transition:background-color .2s}
+html body #agent-lifecycle .lifecycle-accordion summary::-webkit-details-marker{display:none}
+html body #agent-lifecycle .lifecycle-accordion summary::marker{content:''}
+html body #agent-lifecycle .lifecycle-accordion summary:hover{background:#e4ede6}
+html body #agent-lifecycle .lifecycle-accordion summary:focus-visible{outline:2px solid #155947}
+.lifecycle-accordion__number{flex:none;color:#6a7b70;font:500 12px/1 var(--studio-font)}
+.lifecycle-accordion__toggle{position:relative;display:block;width:20px;height:20px;margin-left:auto;flex:none;color:#155947}
+.lifecycle-accordion__toggle::before,.lifecycle-accordion__toggle::after{content:'';position:absolute;left:3px;right:3px;top:9px;height:1.5px;background:currentColor;border-radius:2px}
+.lifecycle-accordion__toggle::after{transform:rotate(90deg)}
+.lifecycle-accordion[open] .lifecycle-accordion__toggle{transform:rotate(45deg)}
+.lifecycle-accordion__body{overflow:hidden;border-radius:16px;background:#fff;margin-top:8px;transform-origin:50% 0}
+.lifecycle-accordion__inner{padding:20px}
+html body #agent-lifecycle .lifecycle-accordion .lifecycle-accordion__inner p{margin:0;max-width:none;color:#435c4e;font:400 16px/1.6 var(--studio-font)}
+@media(min-width:1000px) and (min-height:620px){.fan-story .fan-why-slot{min-height:var(--why-open-height,250px)}}
+@media(max-width:760px){.fan-why-slot{margin-top:24px}.lifecycle-accordion__inner{padding:18px}html body #agent-lifecycle .lifecycle-accordion summary{padding:18px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){html body #agent-lifecycle .lifecycle-accordion summary{transition:none}}
+
+@media(min-width:1000px) and (max-height:780px){
+ html body.page-case-agent #agent-lifecycle.agent-lifecycle-fan.fan-story{--fan-card-height:220px;--fan-card-width:188px}
+ .fan-story .shell{gap:12px}
+ html body.page-case-agent .fan-story .fan-header h2{font-size:36px!important}
+}

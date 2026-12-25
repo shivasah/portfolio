@@ -1,0 +1,55 @@
+/* Original illustrations take the place of the decorative arrows and letter tiles. */
+.writing-editorial .essay {
+  --ink: #19251f;
+  --paper: #f7f9f5;
+  --accent: #c5f83a;
+}
+.writing-editorial .essay:hover { --paper: #edf3e9; }
+.writing-editorial .essay-illustration {
+  display: block;
+  flex: none;
+  align-self: center;
+  width: min(100%, 190px);
+  aspect-ratio: 1;
+  margin: 0 auto 24px;
+  pointer-events: none;
+}
+.writing-editorial .essay-illustration svg { display: block; width: 100%; height: auto; overflow: visible; }
+.writing-editorial .essay--feature { --ink: #eff5eb; --paper: #155947; }
+.writing-editorial .essay--feature:hover { --paper: #124f3f; }
+.writing-editorial .essay--feature .essay-illustration { width: min(100%, 280px); margin-bottom: 24px; }
+.writing-editorial .essay--story { --paper: #f3f4ed; }
+.writing-editorial .essay--story:hover { --paper: #e9eddf; }
+.writing-editorial .essay--framework { --paper: #e4eddf; }
+.writing-editorial .essay--framework:hover { --paper: #edf3e9; }
+.writing-editorial .essay--level { --paper: #ecf3db; }
+.writing-editorial .essay--print { --paper: #dbe9e1; }
+.writing-editorial button.essay--print { background: #dbe9e1; border: 1px solid #e1e8e1; border-radius: 20px; color: #183b2b; }
+.writing-editorial button.essay--print:hover { background: #edf3e9; border-color: #96b39d; }
+.writing-editorial .essay--research { --paper: #fafbf8; }
+.writing-editorial :is(.essay--level,.essay--print,.essay--research):hover { --paper: #edf3e9; }
+.writing-editorial .essay--level h3,.writing-editorial .essay--print h3 { max-width: none; font-size: clamp(26px,2.4vw,34px); }
+@media(min-width:1021px) {
+  .writing-editorial :is(.essay--story,.essay--framework) {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 170px;
+    grid-template-rows: auto 1fr auto;
+    column-gap: 16px;
+    min-height: 330px;
+  }
+  .writing-editorial :is(.essay--story,.essay--framework) .essay-topline { grid-column: 1 / -1; }
+  .writing-editorial :is(.essay--story,.essay--framework) .essay-illustration { grid-column: 2; grid-row: 2 / 4; width: 170px; margin: 0; }
+  .writing-editorial :is(.essay--story,.essay--framework) .essay-content { grid-column: 1; grid-row: 2; padding: 0; }
+  .writing-editorial :is(.essay--story,.essay--framework) .essay-bottom { grid-column: 1; grid-row: 3; }
+  .writing-editorial :is(.essay--story,.essay--framework) h3 { font-size: clamp(25px,2.4vw,34px); }
+}
+@media(min-width:761px) and (max-width:1020px) {
+  .writing-editorial .essay--framework .essay-content { padding-right: 0; }
+  .writing-editorial .essay--feature .essay-illustration { width: min(100%,260px); }
+}
+@media(max-width:760px) {
+  .writing-editorial .essay,.writing-editorial .essay--feature,.writing-editorial .essay--story,.writing-editorial .essay--framework,.writing-editorial[data-filter] .essay { min-height: 570px; }
+  .writing-editorial .essay .essay-illustration { width: min(100%,208px); margin: 0 auto 24px; }
+  .writing-editorial .essay--research .essay-content,.writing-editorial .essay--print .essay-content { margin-top: 0; }
+  .writing-editorial .essay--feature h3 { font-size: 32px; }
+}

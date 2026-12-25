@@ -1,0 +1,76 @@
+/* The navigation is under the reading surface, never over it. */
+:root{--underlay-width:clamp(360px,38vw,600px)}
+html body .studio-header{position:fixed;inset:20px 28px auto;z-index:60;display:flex;justify-content:flex-end;align-items:center;width:auto;max-width:none;height:52px;margin:0;padding:0;border:0;border-radius:0;background:none!important;box-shadow:none!important;backdrop-filter:none!important;transform:none;pointer-events:none}
+html body .studio-header::before,html body .studio-header::after{display:none}
+html body .studio-header .studio-brand{display:flex;align-items:center;justify-content:center;width:112px;height:52px;padding:2px 10px;border-radius:8px;background:#f9f7f0;pointer-events:auto}
+html body .studio-header .studio-brand img{width:92px;height:42px;object-fit:contain}
+html body .underlay-toggle{display:flex;align-items:center;justify-content:center;gap:16px;min-height:52px;padding:12px 19px;color:#1b0803;background:#f9f7f0;border:1px solid #1b08031c;border-radius:999px;font:500 15px/1.2 var(--studio-font);pointer-events:auto;transition:background .2s,border-color .2s}
+html body .underlay-toggle:hover{background:#ffd37d;border-color:#1b0803}
+.underlay-toggle__lines{display:flex;flex-direction:column;justify-content:center;gap:6px;width:22px;height:22px}
+.underlay-toggle__lines i{display:block;height:1.5px;width:22px;background:currentColor;transition:transform .45s cubic-bezier(.76,0,.24,1)}
+[aria-expanded=true]>.underlay-toggle__lines i:first-child{transform:translateY(3.75px) rotate(45deg)}
+[aria-expanded=true]>.underlay-toggle__lines i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+html body .underlay-toggle[hidden]{display:none}
+.site-underlay{padding:110px 6vw 40px;background:#fff;color:#1b0803;font-family:var(--studio-font)}
+.underlay-ready .site-underlay{position:fixed;inset:0 0 0 auto;z-index:0;width:var(--underlay-width);height:100dvh;padding:clamp(100px,14vh,150px) clamp(28px,4vw,64px) 32px;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;visibility:hidden}
+.underlay-ready.site-menu-open .site-underlay{visibility:visible}
+/* Keep the underlay visible throughout the closing motion. */
+.underlay-ready[data-underlay-visible=true] .site-underlay{visibility:visible}
+.underlay-intro{display:flex;flex-direction:column;gap:5px;font-size:13px;line-height:1.45;margin-bottom:clamp(20px,4vh,48px)}
+.underlay-intro>span:last-child{color:#5e4031}
+.underlay-links{display:flex;flex-direction:column;align-items:flex-start;gap:0;counter-reset:navitem}
+html body .underlay-links>a{display:flex;align-items:baseline;gap:16px;width:100%;padding:4px 0;color:#1b0803;text-decoration:none;font:400 clamp(46px,5vw,76px)/1.04 var(--studio-display);letter-spacing:0;text-transform:uppercase;transition:padding .25s}
+.underlay-links>a::before{counter-increment:navitem;content:counter(navitem,decimal-leading-zero);font:500 11px/1 var(--studio-font);min-width:20px;align-self:center;opacity:.55}
+html body .underlay-links>a:hover{padding-left:14px}
+html body .underlay-links>a[aria-current=location]{padding-left:32px}
+.underlay-foot{margin-top:auto;padding-top:32px;display:flex;flex-direction:column;gap:16px;font-size:13px;line-height:1.5}
+.underlay-foot a{display:flex;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid #1b080333;color:inherit;text-decoration:none}
+.underlay-foot>span{font-size:12px;color:#5e4031}
+.underlay-ready .site-content{position:relative;z-index:1;background:#f9f7f0;min-height:100svh}
+.site-menu-open .site-content{border-radius:0;box-shadow:none;clip-path:inset(var(--menu-clip-top,0px) 0 var(--menu-clip-bottom,0px) 0 round 0 24px 24px 0);pointer-events:none}
+html.site-menu-open,html.site-menu-open body{background:#fff!important}
+html.site-menu-open,html.site-menu-open body{overflow:hidden!important;overscroll-behavior:none}
+.underlay-dismiss{position:fixed;inset:0 var(--underlay-width) 0 0;z-index:50;background:transparent;border:0;margin:0;padding:0}
+.underlay-dismiss[hidden]{display:none}
+.underlay-ready body.studio-home #main{padding-top:88px}
+.underlay-ready body.studio-detail #main{padding-top:80px}
+.underlay-ready body.studio-home .reference-hero{min-height:calc(100svh - 88px)}
+.site-underlay--chapters .underlay-intro strong{font:400 36px/1.05 var(--studio-display);text-transform:uppercase}
+html body .site-underlay--chapters .underlay-links>a{font-size:clamp(26px,3vh,38px);padding-block:6px}
+.site-underlay--chapters .underlay-intro{margin-bottom:24px}
+html.case-embedded .site-underlay{display:none}
+:is(.underlay-toggle,.site-underlay a):focus-visible{outline:2px solid #1b0803;outline-offset:5px}
+@media(max-width:760px){:root{--underlay-width:calc(100vw - 28px)}html body .studio-header{inset:14px 16px auto;height:46px}html body .studio-header .studio-brand{height:46px;width:98px;padding:0 8px}html body .studio-header .studio-brand img{width:82px;height:40px}html body .underlay-toggle{min-height:46px;padding:10px 15px;font-size:14px;gap:12px}.underlay-ready .site-underlay{padding:96px 30px 28px}.underlay-intro{margin-bottom:28px}html body .underlay-links>a{font-size:clamp(43px,7.2vh,62px);padding-block:5px}.underlay-foot{padding-top:28px}.underlay-ready body.studio-home #main{padding-top:76px}.underlay-ready body.studio-home .reference-hero{min-height:calc(100svh - 76px)}html body .site-underlay--chapters .underlay-links>a{font-size:29px;padding-block:6px}}
+@media(max-height:700px) and (min-width:761px){.underlay-ready .site-underlay{padding-top:92px}.underlay-intro{margin-bottom:18px}html body .underlay-links>a{font-size:46px}.underlay-foot{padding-top:20px}}
+@media(prefers-reduced-motion:reduce){.underlay-toggle__lines i,.underlay-links>a{transition:none}}
+@media print{.studio-header,.site-underlay,.underlay-dismiss{display:none!important}.site-content{transform:none!important}}
+/* Legacy case styles impose a body font on every descendant. */
+html body.page-case .site-underlay .underlay-links>a,
+html body.page-case .site-underlay .underlay-intro strong{font-family:var(--studio-display)!important}
+
+/* One capsule with two separate, accessible actions: home and menu. */
+html body .studio-control {
+ display:flex;align-items:center;width:max-content;height:52px;padding:3px;
+ border:1px solid #1b080329;border-radius:999px;background:var(--studio-paper,#f9f7f0);
+ box-shadow:0 4px 16px #1b080312;pointer-events:auto;
+}
+html body .studio-control .studio-brand {
+ display:flex;align-items:center;justify-content:center;width:104px;height:44px;
+ padding:0 9px;border-radius:999px;background:transparent;pointer-events:auto;
+}
+html body .studio-control .studio-brand img {width:86px;height:40px;object-fit:contain}
+html body .studio-control .underlay-toggle {
+ position:relative;inset:auto;display:flex;flex:none;align-items:center;justify-content:center;
+ width:44px;height:44px;min-height:44px;margin:0;padding:0;gap:0;
+ border:0;border-radius:50%;background:transparent;color:var(--studio-ink,#1b0803);
+}
+html body .studio-control :is(.studio-brand,.underlay-toggle):hover {background:var(--folio-yellow,#ffd37d)}
+html body .studio-control :is(a,button):focus-visible {outline:2px solid var(--studio-ink,#1b0803);outline-offset:2px}
+html body .studio-control[hidden] {display:none}
+
+@media(max-width:760px) {
+ html body .studio-control {height:48px;padding:1px}
+ html body .studio-control .studio-brand {width:94px}
+ html body .studio-control .studio-brand img {width:80px}
+}
+@media(prefers-reduced-motion:reduce) {html body .site-underlay .underlay-links>a {transition:none}}

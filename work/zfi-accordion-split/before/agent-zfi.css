@@ -1,0 +1,86 @@
+/* ZFI evidence and lessons share one simple radius and image-first hierarchy. */
+html body.page-case-agent #direction { --zfi-radius: 20px; }
+html body.page-case-agent #direction .zfi-evidence-frame {
+  position: relative;
+  aspect-ratio: 2020 / 1274;
+  overflow: hidden;
+  border-radius: var(--zfi-radius);
+  background: #fff;
+  isolation: isolate;
+}
+/* Clip only the original screenshot's 14px decorative perimeter, not its UI. */
+html body.page-case-agent #direction .zfi-evidence-frame img {
+  position: absolute;
+  top: calc(-100% * 14 / 1274);
+  left: calc(-100% * 14 / 2020);
+  display: block;
+  width: calc(100% * 2048 / 2020) !important;
+  height: calc(100% * 1302 / 1274) !important;
+  max-width: none !important;
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+html body.page-case-agent #direction .zfi-lessons {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(180px, .6fr) repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  margin-top: 8px;
+}
+html body.page-case-agent #direction .zfi-lessons__heading {
+  margin: 12px 0 0;
+  max-width: 10ch;
+  font: 600 clamp(28px, 2.4vw, 36px)/1.16 var(--font-body);
+  letter-spacing: -.035em;
+  color: var(--paper);
+}
+html body.page-case-agent #direction .zfi-lesson {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(24px, 2.2vw, 32px);
+  border: 0;
+  border-radius: var(--zfi-radius);
+  background: #f47f43;
+  color: #1b0803;
+  box-shadow: none;
+}
+html body.page-case-agent #direction .zfi-lesson:last-child { background: #ffd37d; }
+.zfi-lesson__art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: clamp(200px, 18vw, 250px);
+  margin-bottom: 24px;
+}
+.zfi-lesson__art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 280px;
+  object-fit: contain;
+}
+html body.page-case-agent #direction .zfi-lesson h3 {
+  margin: 0 0 12px;
+  font: 600 clamp(25px, 2.05vw, 30px)/1.18 var(--font-body) !important;
+  letter-spacing: -.035em;
+  color: #1b0803;
+}
+html body.page-case-agent #direction .zfi-lesson p {
+  margin: 0;
+  font: 400 17px/1.5 var(--font-body);
+  color: #1b0803;
+}
+@media (max-width: 1050px) {
+  html body.page-case-agent #direction .zfi-lessons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html body.page-case-agent #direction .zfi-lessons__heading { grid-column: 1 / -1; max-width: none; margin: 0; }
+}
+@media (max-width: 640px) {
+  html body.page-case-agent #direction .zfi-lessons { grid-template-columns: 1fr; gap: 20px; }
+  html body.page-case-agent #direction .zfi-lesson { padding: 26px; }
+  .zfi-lesson__art { height: 210px; }
+  html body.page-case-agent #direction .zfi-lesson h3 { font-size: 27px !important; }
+}

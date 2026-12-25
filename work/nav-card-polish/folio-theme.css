@@ -1,0 +1,244 @@
+/* Squiggle-inspired palette and editorial type.
+   Existing content, layouts and product UI retain their structure. */
+@font-face {
+  font-family: 'League Gothic';
+  src: url('assets/fonts/league-gothic-variable.ttf') format('truetype');
+  font-weight: 400;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+:root {
+  --studio-font: Manrope, Arial, sans-serif;
+  --studio-display: 'League Gothic', Impact, sans-serif;
+  --studio-paper: #f9f7f0;
+  --studio-ink: #1b0803;
+  --studio-dark: #1b0803;
+  --studio-muted: #6d625c;
+  --studio-accent: #1b0803;
+  --studio-accent-gradient: linear-gradient(135deg,#322725,#1b0803);
+  --studio-pale: #ffd37d;
+  --studio-line: #ded6c8;
+  --folio-yellow: #ffd37d;
+  --folio-orange: #f47f43;
+  --folio-mint: #77c69c;
+  --folio-blue: #9ed0ff;
+  --accent-green: #ffd37d;
+  --highlight-ink: #ffd37d;
+  --earth-limestone: #f9f7f0;
+  --earth-stone: #ffd37d;
+  --earth-ink: #1b0803;
+  --earth-secondary: #6d625c;
+  --earth-moss: #1b0803;
+  --earth-clay: #f47f43;
+  --earth-forest: #1b0803;
+  --earth-sage: #77c69c;
+  --earth-oat: #ffd37d;
+  --earth-on-dark: #f9f7f0;
+  --earth-on-dark-muted: #dacfbf;
+  --font-display: var(--studio-display);
+  --font-body: var(--studio-font);
+  --font-sans: var(--studio-font);
+  --paper: #f9f7f0;
+  --ink: #1b0803;
+  --line: #ded6c8;
+}
+html, html body { font-family:var(--studio-font); background:var(--studio-paper); color:var(--studio-ink); }
+::selection { background:#ffd37d; color:#1b0803; }
+/* Condensed lettering is reserved for editorial headlines. Navigation and
+   interface demonstrations keep the wider text face. */
+html body :is(.reference-heading,.section-heading h2,.intro-copy h2,.project-copy h3,.beyond-intro h2),
+html body.studio-detail.page-case #main :is(.case-cover h1,.agent-section-heading,.section-title-fixed,.pitch-v24__title,.mr-heading h2,.mr-why-title,.mr-pain,.fan-header h2,.decision-card-wide-v70__title,.rc-heading h2),
+html body .cv-section h2, html body #cv-name {
+  font-family:var(--studio-display)!important;
+  font-weight:400!important;
+  font-stretch:normal;
+  font-style:normal;
+  text-transform:uppercase;
+  letter-spacing:-.005em!important;
+  line-height:1.02!important;
+}
+html body.studio-home .reference-heading {
+  font-size:clamp(100px,min(16.8vw,22svh),230px);
+  line-height:.91!important;
+  letter-spacing:-.01em!important;
+  padding-bottom:.12em;
+}
+.studio-home .hero-eyebrow { color:var(--studio-muted); }
+.studio-home .studio-hero.reference-hero {
+  background-color:var(--studio-paper);
+  background-image:linear-gradient(90deg,#1b080307 1px,transparent 1px);
+  background-size:calc(100% / 12) 100%;
+}
+.studio-home .hero-editorial { margin-top:clamp(28px,4svh,48px); }
+.studio-home .hero-tenure strong { font-family:var(--studio-display);font-size:64px;font-weight:400;line-height:1;letter-spacing:0; }
+html body .section-heading h2 { font-size:clamp(64px,8vw,112px); }
+html body .intro-copy h2 { font-size:clamp(66px,7vw,108px); }
+html body .project-copy h3 { font-size:clamp(58px,6vw,84px); }
+html body .beyond-intro h2 { font-size:clamp(100px,14vw,220px);line-height:.92!important; }
+html body .project-scene { background:#ffd37d; }
+html body .project-scene[data-project="agent-management"] { background:var(--folio-orange); }
+html body .studio-tools { background:#ffd37d; }
+html body .studio-beyond { background:#f9f7f0; }
+html body .intro-proof strong { font-family:var(--studio-display);font-weight:400;font-size:48px;letter-spacing:0; }
+/* Yellow pencil emphasis, one shared colour on every page. */
+html body span[data-highlight] { background:none!important;color:inherit!important; }
+html body .highlight-underline { z-index:0; }
+html body .highlight-path { stroke:var(--highlight-ink)!important; }
+html body .reference-heading .highlight-underline { bottom:-.06em;height:.15em; }
+html body .reference-heading .highlight-text { padding-bottom:.03em; }
+/* Compact controls retain the existing interaction and accessible contrast. */
+html body .meadow-cta.meadow-cta { background:#f9f7f0!important;color:#1b0803!important; }
+html body .meadow-cta.meadow-cta::before { background:#ffd37d; }
+html body .meadow-cta.meadow-cta .meadow-cta-arrow { background:#ffd37d;color:#1b0803!important; }
+html body .meadow-cta.meadow-cta:is(:hover,:focus-visible) { color:#1b0803!important; }
+html body .meadow-cta.meadow-cta:is(:hover,:focus-visible) .meadow-cta-arrow { background:#1b0803;color:#f9f7f0!important; }
+html body.studio-home .studio-nav a[aria-current=location] { background:#1b0803;color:#f9f7f0; }
+html body.studio-home .studio-header { background:#f9f7f0db; }
+html body .visitor-cursor { color:#1b0803; }
+html body .visitor-cursor-label { background:#1b0803;color:#f9f7f0; }
+/* Books keep their original titles, illustration art and links. */
+html body .writing-shelf .ws-hero h2 {
+  font:400 clamp(84px,8vw,118px)/.94 var(--studio-display);
+  letter-spacing:-.005em;text-transform:uppercase;
+}
+html body .writing-shelf .is-grid .ws-hero h2 { font-size:62px;line-height:1;letter-spacing:0; }
+html body .writing-shelf .ws-detail-title { font-family:var(--studio-display);font-weight:400;font-size:clamp(48px,5.4vw,76px);line-height:1.04;letter-spacing:0;text-transform:uppercase; }
+/* Case-study hierarchy: the tall face introduces a chapter, the text face
+   carries explanations, data and the actual product interface. */
+html body.studio-detail .case-cover h1 { font-size:clamp(88px,12vw,168px)!important; }
+html.case-embedded body.studio-detail .case-cover h1 { font-size:clamp(80px,calc((100vw - var(--case-gutter)) * .125),148px)!important; }
+html body.studio-detail :is(.agent-section-heading,.section-title-fixed,.pitch-v24__title,.mr-heading h2,.mr-why-title,.fan-header h2,.rc-heading h2) { font-size:clamp(52px,5.8vw,84px)!important; }
+html body.studio-detail .decision-card-wide-v70__title { font-size:clamp(48px,5.4vw,76px)!important; }
+html body.studio-detail .mr-pain { font-size:clamp(64px,7vw,104px)!important; }
+html body.studio-detail #analogy-title { font-family:var(--studio-display);font-size:clamp(58px,7vw,100px);font-weight:400;text-transform:uppercase;line-height:1;letter-spacing:0; }
+html body .case-sheet .sheet-title h2 { font-family:var(--studio-display);font-weight:400;font-size:42px;line-height:1.04;letter-spacing:0;text-transform:uppercase; }
+html body .case-sheet .sheet-toolbar { color:#1b0803; }
+html body .case-sheet .sheet-toolbar .sheet-sections button[aria-current=true] { color:#f9f7f0;background:#1b0803; }
+html body .case-sheet .sheet-toolbar .sheet-sections button[aria-current=true]::before { color:#ffd37d; }
+html body .reading-header h1 { font-family:var(--studio-display);font-size:clamp(64px,7vw,110px);font-weight:400;line-height:1.02;letter-spacing:0;text-transform:uppercase; }
+html body .reading-body :is(h2,h3) { font-family:var(--studio-font); }
+html body .cv-section h2 { font-size:52px; }
+html body #cv-name { font-size:clamp(100px,14vw,180px); }
+/* The same paper and ink finish in both homepage and case-study endings. */
+html body .stt-title { font-family:var(--studio-display);font-weight:400;font-size:clamp(90px,17cqw,230px);line-height:.94;letter-spacing:0;text-transform:uppercase; }
+html body .stt-tapes { font-family:var(--studio-font);font-size:clamp(18px,3cqw,38px);line-height:1.2;letter-spacing:-.025em; }
+html body .stt-tape-a { --tc:#1b0803; }
+html body .stt-tape-b { --tc:#f9f7f0; }
+@media(max-width:760px) {
+  html body.studio-home .reference-heading { font-size:clamp(76px,18.8vw,142px);line-height:.94!important; }
+  .studio-home .hero-editorial { margin-top:28px; }
+  .studio-home .hero-tenure strong { font-size:48px; }
+  html body .section-heading h2 { font-size:clamp(58px,14vw,82px); }
+  html body .intro-copy h2 { font-size:clamp(56px,13.5vw,80px); }
+  html body .project-copy h3 { font-size:58px; }
+  html body .beyond-intro h2 { font-size:clamp(76px,19vw,132px); }
+  html body.studio-detail .case-cover h1,
+  html.case-embedded body.studio-detail .case-cover h1 { font-size:clamp(44px,13.5vw,100px)!important; }
+  html body.studio-detail :is(.agent-section-heading,.section-title-fixed,.pitch-v24__title,.mr-heading h2,.mr-why-title,.fan-header h2,.rc-heading h2) { font-size:clamp(46px,11.5vw,68px)!important; }
+  html body.studio-detail .decision-card-wide-v70__title { font-size:46px!important; }
+  html body .writing-shelf .ws-hero h2 { font-size:clamp(70px,18vw,102px); }
+  html body .writing-shelf .is-grid .ws-hero h2 { font-size:48px; }
+  html body .writing-shelf .ws-detail-title { font-size:40px; }
+  html body .reading-header h1 { font-size:56px; }
+}
+/* Supporting chapter headings and pastel objects. */
+html body.studio-detail :is(.agent-install-flow__header h2,.mr-report-scenario h2,.mrc-heading h2,.design-influence-v73__head h2,.mr-analogy-intro h2,#mr-partnership-title,.case-next__header h2) {
+  font-family:var(--studio-display)!important;font-weight:400!important;text-transform:uppercase;
+  font-size:clamp(52px,5.8vw,84px)!important;line-height:1.02!important;letter-spacing:0!important;
+}
+
+
+
+
+
+
+html body #why-it-mattered .gravity-card { --circle:#ffd37d;--circle-light:#ffe6b7;--circle-ink:#1b0803; }
+html body #why-it-mattered .gravity-card:nth-child(2 of .gravity-card) { --circle:#9ed0ff;--circle-light:#d5eaff;--circle-ink:#1b0803; }
+html body #why-it-mattered .gravity-card:nth-child(3 of .gravity-card) { --circle:#77c69c;--circle-light:#c9e7d4;--circle-ink:#1b0803; }
+@media(max-width:760px) {
+  html body.studio-detail :is(.agent-install-flow__header h2,.mr-report-scenario h2,.mrc-heading h2,.design-influence-v73__head h2,.mr-analogy-intro h2,#mr-partnership-title,.case-next__header h2) { font-size:46px!important; }
+}
+@media(max-width:760px) {
+  html body.studio-home .reference-heading { font-size:clamp(60px,19.5vw,142px); }
+}
+html body.page-case-agent .fan-story .fan-header h2 { font-size:clamp(44px,4.8vw,64px)!important;line-height:1.02!important; }
+html body.page-case-reports .mr-why-statement { font-family:var(--studio-font)!important;font-weight:500;letter-spacing:-.03em; }
+html body .studio-intro .intro-proof strong { font-family:var(--studio-font);font-weight:500;letter-spacing:-.035em; }
+@media(max-width:760px) {
+  html body.page-case-agent .fan-story .fan-header h2 { font-size:42px!important; }
+}
+/* Legacy components also use --font-display for small interface labels.
+   Keep that alias readable; tall headlines are selected explicitly above. */
+:root { --font-display:var(--studio-font); }
+html body.page-case-agent #solution.agent-install-flow .agent-install-flow__header h2 {
+  font:400 clamp(42px,4.5vw,64px)/1 var(--studio-display)!important;letter-spacing:0!important;
+}
+html body.page-case-agent #solution.agent-install-flow .agent-install-flow__header h3,
+html body.page-case-reports #solution .mr-report-scenario h3 {
+  font-family:var(--studio-font)!important;font-weight:500!important;
+}
+@media(max-width:760px) {
+  html body.page-case-agent #solution.agent-install-flow .agent-install-flow__header h2 { font-size:38px!important; }
+}
+html body .mr-demo-tabs { background:#ffd37d; }
+@media(max-width:380px) {
+  html body .mr-demo-tabs { width:100%;max-width:100%;flex-wrap:wrap;border-radius:24px; }
+  html body .mr-demo-tabs [role=tab] { flex:1 1 80px;padding-inline:8px;font-size:12px;white-space:normal; }
+}
+
+/* One type and colour system for editorial content and controls. */
+:root {
+ --font-geometric:var(--studio-font);--font-neue:var(--studio-font);
+ --font-hand:var(--studio-font);--font-scribble:var(--studio-font);
+ --font-signature:var(--studio-font);--font-belove:var(--studio-font);
+ --ns-hand:var(--studio-font);--mh-body:var(--studio-font);--mh-display:var(--studio-font);
+ --paper-2:var(--folio-yellow);--orange:var(--folio-orange);--orange-soft:var(--folio-yellow);
+ --lavender:var(--folio-blue);--lavender-2:var(--folio-blue);
+}
+html body .project-scene { background:var(--folio-yellow); }
+html body .project-scene[data-project="agent-management"] { background:var(--folio-orange); }
+html body .project-copy :is(p, .project-result span) { color:var(--studio-ink); }
+html body .studio-tools { background:var(--folio-blue); }
+html body .fan-card:nth-child(1 of .fan-card) .fan-front { background:var(--folio-orange); }
+html body .fan-card:nth-child(2 of .fan-card) .fan-front { background:var(--folio-yellow); }
+html body .fan-card:nth-child(3 of .fan-card) .fan-front { background:var(--folio-blue); }
+html body .fan-card:nth-child(4 of .fan-card) .fan-front { background:var(--folio-mint); }
+html body .fan-card:nth-child(5 of .fan-card) .fan-front { background:var(--folio-yellow); }
+html body .fan-story .fan-card .fan-front { outline:none; }
+html body .fan-card .fan-back { background:var(--studio-ink);color:var(--studio-paper); }
+html body.page-case-reports.studio-detail #main > section { --report-section-paper:var(--studio-paper); }
+html body.page-case-reports.studio-detail #main > :is(#discovery,#summary) { --report-section-paper:var(--folio-yellow); }
+html body.page-case-reports.studio-detail #main > #period { --report-section-paper:var(--folio-mint); }
+html body.page-case-reports.studio-detail #main > #influence { --report-section-paper:var(--folio-blue); }
+html body.page-case-reports.studio-detail #main > .section--ink { --report-section-paper:var(--studio-ink); }
+html body.page-case-reports.studio-detail { --report-card:var(--studio-paper); }
+html body.page-case-reports.studio-detail #main .gravity-card:first-child { --circle:var(--folio-yellow); }
+html body.page-case-reports.studio-detail #main > section { --report-paper-wash:color-mix(in srgb,var(--report-section-paper) 94%,transparent); }
+html body.page-case-reports.studio-detail #main :is(.mr-tactile-card,.mr-tactile-persona) { --ns-hand:var(--studio-font); }
+html body .ws-original { display:inline-flex;gap:8px;align-items:center; }
+html body :is(.underlay-foot,.ws-original,.ws-cover-byline) .ui-icon { width:18px;height:18px; }
+html body .writing-shelf .ws-cover-byline .ui-icon { width:14px;height:14px; }
+
+html body :is(.sheet-related-card__action,.sheet-related-card__pitch,.reading-original) {display:flex;align-items:center;gap:10px}
+html body :is(.sheet-related-card__action,.sheet-related-card__pitch,.reading-original) .ui-icon {width:18px;height:18px;flex-shrink:0}
+html body .mr-ui-demo-heading kbd {background:var(--folio-yellow);color:var(--studio-ink)}
+
+/* Strong accent papers keep secondary copy readable. */
+html body :is(.project-scene,.studio-tools) {--studio-muted:#322725}
+html body .studio-tools :is(.section-heading p,.experiment p) {color:#322725}
+html body.page-case-reports.studio-detail #main > :is(#discovery,#summary,#period,#influence) :is(p,figcaption) {color:#322725!important}
+html body .fan-front :is(.fan-number,.fan-hint) {opacity:.85}
+
+/* The overview continues the colour of its homepage project card. */
+html body.page-case-reports.studio-detail #main > #top.case-cover {
+ --report-section-paper:var(--folio-yellow);background:var(--folio-yellow)!important;
+}
+html body.page-case-agent.studio-detail #main > #top.case-cover {
+ background:var(--folio-orange)!important;
+}
+html body.studio-detail #main > #top.case-cover :is(.section-kicker,.case-deck,.case-meta) {
+ color:var(--folio-ink,#1b0803)!important;
+}
+
+/* Domain-Centric Views uses the green project paper. */
+html body #main .additional-work .notched-card[data-project="domain-centric"] { --notched-fill:var(--folio-mint); }

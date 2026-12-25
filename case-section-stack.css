@@ -1,0 +1,30 @@
+/* Subsections flow normally. Only each explorer chapter's final viewport holds. */
+.case-stack-anchor{display:block;position:relative;height:0;margin:0;padding:0;border:0;pointer-events:none}
+html body.studio-detail #main>.case-flow-section{position:relative;margin-block:0!important;background-color:var(--chapter-paper,#f9f7f0)!important}
+/* Contain child margins without creating a scroll container around sticky scenes. */
+html body.studio-detail #main>section.case-block-surface{display:flow-root!important}
+/* The new colour arrives before its heading. This band is opaque and absorbs
+   pointer input, so it cannot expose a previous chapter underneath. */
+html body.studio-detail #main>.case-chapter-lead{position:relative;display:block;width:100%;height:clamp(64px,11svh,128px);margin:0;padding:0;border:0;clip-path:inset(-64px 0 0);pointer-events:auto}
+html body.studio-detail #main>section.case-paper-sheet.has-chapter-lead{box-shadow:none!important}
+@media(max-width:760px){html body.studio-detail #main>.case-chapter-lead{height:clamp(48px,8svh,72px)}}
+html body.studio-detail #main>.case-stack-chapter{
+ position:sticky!important;top:var(--chapter-top,0px)!important;z-index:var(--chapter-order,1);
+ isolation:isolate;background-color:var(--chapter-paper,#f9f7f0)!important;overflow:clip;
+}
+.case-stack-shade{position:absolute;inset:0;z-index:100;pointer-events:none;background:#1b0803;opacity:var(--chapter-dim,0)}
+.case-stack-chapter.is-stepping-back{clip-path:inset(var(--chapter-crop,0px) 0 0 round var(--chapter-radius,0px));pointer-events:none;opacity:var(--chapter-fade,1);filter:blur(var(--chapter-blur,0px))}
+html body.studio-detail #main>.case-stack-chapter.is-covered{visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+html body.studio-detail #main.case-stack-measuring>.case-stack-chapter{position:relative!important;top:auto!important;transform:none!important;clip-path:none!important}
+@media print{html body.studio-detail #main>.case-stack-chapter{position:relative!important;top:auto!important;transform:none!important;clip-path:none!important;overflow:visible!important;visibility:visible!important;opacity:1!important}.case-stack-shade{display:none}}
+
+html body.studio-detail #main.case-stack-measuring>.case-stack-chapter {filter:none!important;opacity:1!important}
+@media (prefers-reduced-motion:reduce),print {
+ .case-stack-chapter.is-stepping-back {filter:none!important;opacity:1!important}
+}
+
+@media print{html body.studio-detail #main>.case-chapter-lead{display:none}}
+
+/* The underlay footer stays inert and fully hidden until its reveal begins. */
+html body.studio-detail #main>.case-next:not(.is-revealing){opacity:0!important;pointer-events:none!important}
+@media print{html body.studio-detail #main>.case-next:not(.is-revealing){opacity:1!important}}

@@ -1,0 +1,173 @@
+/* Illustration-led cards, scoped to the original Management Reports page. */
+html body #main .mr-tactile-card.notched-card.notched-card,
+html body #main .mr-tactile-card.learning-cutout {
+  --tactile-surface: #f9f7f0;
+  --ink: #1b0803;
+  --accent: var(--accent-green, #ffd37d);
+  --paper: var(--tactile-surface);
+  --card-round: 24px;
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 26px;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 28px 30px 32px !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  background: transparent !important;
+  text-align: left;
+  overflow: visible !important;
+}
+html body #main .mr-tactile-card.notched-card::before,
+html body #main .mr-tactile-card.learning-cutout::before {
+  border: 1px solid #ded6c8 !important;
+  border-radius: 24px !important;
+  background: var(--tactile-surface) !important;
+  box-shadow: 0 2px 3px #1b080304 !important;
+}
+html body #main .mr-tactile-card > .learning-cutout__notch { display: none !important; }
+html body #main .mr-tactile-card > .learning-cutout__copy {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 44ch !important;
+  margin: 0 auto !important;
+  text-align: left;
+}
+html body #main .mr-tactile-card .learning-cutout__number { margin-bottom: 14px; }
+html body #main .mr-tactile-card .mr-note-label { margin-bottom: 14px !important; }
+html body #main .mr-tactile-card .mr-tactile-art {
+  display: grid !important;
+  place-items: center;
+  position: relative !important;
+  inset: auto !important;
+  flex: none;
+  align-self: center;
+  width: min(100%, 256px) !important;
+  height: auto !important;
+  aspect-ratio: 1;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 18px;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  overflow: visible;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+html body #main .mr-tactile-art svg,
+html body #main .mr-tactile-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+/* Full-size static artwork keeps its own ink and lime palette. */
+html body #main .mr-tactile-card .mr-tactile-art[data-static-illustration] img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: contain;
+  filter: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+html body #main .mr-tactile-art::before,
+html body #main .mr-tactile-art::after { display: none !important; }
+html body #main button.mr-tactile-art:focus-visible {
+  outline: 2px solid #1b0803 !important;
+  outline-offset: 4px !important;
+}
+/* Existing disclosure cards retain their controls and readable text. */
+html body #main .mr-tactile-card .agent-learning-card__detail { min-height: 0 !important; }
+html body #main .mr-tactile-card > .agent-learning-card__hint {
+  display: grid !important;
+  place-items: center;
+  position: absolute !important;
+  inset: 20px 20px auto auto !important;
+  width: 32px;
+  height: 32px;
+  margin: 0 !important;
+  border: 1px solid #ded6c8;
+  border-radius: 50%;
+  color: #1b0803;
+  background: var(--tactile-surface);
+}
+@media (max-width: 760px) {
+  html body #main .mr-tactile-card.notched-card.notched-card,
+  html body #main .mr-tactile-card.learning-cutout {
+    gap: 22px;
+    padding: 22px 24px 28px !important;
+    --card-round: 22px;
+    border-radius: 22px !important;
+  }
+  html body #main .mr-tactile-card.notched-card::before,
+  html body #main .mr-tactile-card.learning-cutout::before { border-radius: 22px !important; }
+  html body #main .mr-tactile-card .mr-tactile-art { width: min(100%, 224px) !important; }
+}
+/* The two personas share the pigment and accent, but keep their larger stage. */
+.page-case-reports .mr-tactile-persona {
+  --ink: #1b0803;
+  --paper: #f9f7f0;
+  --accent: #ffd37d;
+  align-self: start;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+@media (min-width: 901px) {
+  .page-case-reports .mr-tactile-persona { position: sticky; top: 100px; }
+}
+.page-case-reports .mr-tactile-persona .mr-tactile-art {
+  width: 100%;
+  aspect-ratio: 1;
+  background: transparent;
+}
+.page-case-reports .mr-tactile-persona svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.mr-tactile-persona__controls { position: absolute; top: 0; right: 0; display: flex; margin: 0; z-index: 1; }
+.mr-persona-replay {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  border: 1px solid #ded6c8;
+  border-radius: 99px;
+  padding: 8px 17px;
+  background: transparent;
+  color: #1b0803;
+  font: 500 14px/1.2 var(--font-body, sans-serif);
+  cursor: pointer;
+}
+.mr-persona-replay > span { font-size: 22px; line-height: 1; }
+.mr-persona-replay:hover { background: #fff1d9; }
+.mr-persona-replay:focus-visible { outline: 2px solid #1b0803; outline-offset: 4px; }
+@media (max-width: 760px) {
+  .page-case-reports .mr-tactile-persona { max-width: 360px; }
+}
+
+/* Page-wide paper finishes live in management-paper.css. */
+
+/* Reflection family — 25 original editorial scenes. */
+html body #main .mr-tactile-card.mr-tactile-card.mr-tactile-card:has(svg[data-style="reflection-family-v2"]),
+html body #main .mr-tactile-card.mr-tactile-card.mr-tactile-card:has(svg[data-native-motion]) {
+  --ink: #322725;
+  --accent: #ffd37d;
+}

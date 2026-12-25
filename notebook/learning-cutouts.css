@@ -1,0 +1,27 @@
+/* Rounded notch geometry follows the user-selected Notched Project Card:
+   https://21st.dev/@maudbenaddi/components/notched-project-card
+   Original portfolio content and icons; no reference photographs or demo copy. */
+.agent-learning-section{--learning-surface:#f3f7f4;background:var(--learning-surface)!important}
+.learning-cutout-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:1120px;margin-inline:auto}
+.learning-cutout-grid--three{grid-template-columns:repeat(3,minmax(0,1fr))}
+:is(.learning-cutout,.notched-card){--notch:120px;--notch-curve:72px;--card-round:40px;--icon-size:96px;position:relative;isolation:isolate;min-height:344px;padding:30px 32px calc(var(--notch) + var(--card-round) + 8px);break-inside:avoid;color:#142c24}
+:is(.learning-cutout,.notched-card)::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:var(--card-round);background:#e5eee7}
+.learning-cutout__notch{position:absolute;right:0;bottom:0;width:var(--notch);height:var(--notch);border-top-left-radius:var(--notch-curve);background:var(--learning-surface);pointer-events:none}
+.learning-cutout__notch::before,.learning-cutout__notch::after{content:'';position:absolute;width:var(--card-round);height:var(--card-round);background:radial-gradient(circle at top left,transparent calc(var(--card-round) - .5px),var(--learning-surface) var(--card-round))}
+.learning-cutout__notch::before{bottom:100%;right:0}
+.learning-cutout__notch::after{right:100%;bottom:0}
+.learning-cutout__copy{position:relative;z-index:1}
+:is(.learning-cutout,.notched-card):nth-child(2n)::before{background:#d9e9df}
+.learning-cutout__number{display:block;margin:0 0 26px;font:500 13px/1.4 var(--studio-font,Inter,Arial,sans-serif);color:#526b5d}
+.learning-cutout h3{font:600 clamp(25px,2.15vw,32px)/1.14 var(--studio-font,Inter,Arial,sans-serif)!important;letter-spacing:-.035em;margin:0 0 20px!important;max-width:22ch;color:#142c24!important}
+.learning-cutout p{font:400 17px/1.6 var(--studio-font,Inter,Arial,sans-serif)!important;margin:0!important;max-width:40ch;color:#435c4e!important}
+.learning-cutout__icon{position:absolute;right:0;bottom:0;z-index:2;width:var(--icon-size);height:var(--icon-size);border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#216d55,#104b3b);transition:transform .45s cubic-bezier(.2,.8,.2,1);box-shadow:inset 0 1px 0 #ffffff20}
+.learning-cutout__icon img{display:block;width:48px;height:48px;object-fit:contain;filter:brightness(0) invert(1)}
+:is(.learning-cutout,.notched-card):nth-child(2n) .learning-cutout__icon{background:#c5f83a}
+:is(.learning-cutout,.notched-card):nth-child(2n) .learning-cutout__icon img{filter:brightness(0);opacity:.85}
+.learning-cutout-grid--three :is(.learning-cutout,.notched-card){--notch:104px;--notch-curve:62px;--card-round:32px;--icon-size:84px;min-height:430px;padding-inline:28px}
+.learning-cutout-grid--three .learning-cutout h3{font-size:28px!important}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){:is(.learning-cutout,.notched-card):hover .learning-cutout__icon{transform:translateY(-4px) rotate(-7deg)}}
+@media(max-width:1000px){.learning-cutout-grid--three{grid-template-columns:1fr}.learning-cutout-grid--three :is(.learning-cutout,.notched-card){min-height:320px}.learning-cutout-grid--three .learning-cutout p{max-width:48ch}}
+@media(max-width:760px){.learning-cutout-grid{grid-template-columns:1fr;gap:24px}.learning-cutout,.learning-cutout-grid--three :is(.learning-cutout,.notched-card){padding:28px 28px calc(var(--notch) + var(--card-round) + 8px);min-height:340px;--notch:104px;--notch-curve:62px;--card-round:32px;--icon-size:84px}.learning-cutout__icon img{width:44px;height:44px}.learning-cutout h3,.learning-cutout-grid--three .learning-cutout h3{font-size:27px!important}.learning-cutout p{font-size:16px!important}.learning-cutout__number{margin-bottom:24px}}
+@media(prefers-reduced-motion:reduce){.learning-cutout__icon{transition:none}}

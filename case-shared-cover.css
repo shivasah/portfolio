@@ -1,0 +1,42 @@
+/* A common headline and UI composition connect the card to its overview. */
+.case-title-word { display:inline-block;white-space:pre; }
+html body.studio-detail #main > #top.case-cover--shared {
+ display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.75fr);
+ align-items:end;gap:28px 5vw;padding:100px 6vw 56px!important;
+ min-height:100svh;overflow:hidden;background-image:none!important;
+}
+html body.studio-detail #top.case-cover--shared .case-cover-copy {
+ width:auto;max-width:none;margin:0;padding:0;
+}
+html body.studio-detail #top.case-cover--shared h1 {
+ font-size:clamp(76px,6.8vw,104px)!important;margin:0!important;
+ line-height:1.02!important;letter-spacing:-.005em!important;
+}
+html body.studio-detail #top.case-cover--shared .section-kicker { margin:0 0 18px; }
+html body.studio-detail #top.case-cover--shared .case-cover-details { padding:0 0 7px; }
+html body.studio-detail #top.case-cover--shared .case-deck {
+ font-size:clamp(18px,1.65vw,24px);line-height:1.45;letter-spacing:-.025em;
+ max-width:420px;margin:0 0 24px;
+}
+html body.studio-detail #top.case-cover--shared .case-meta { margin:0;font-size:13px;line-height:1.6; }
+html body.studio-detail #main #top.case-cover--shared > .case-cover-media {
+ grid-column:1/-1;justify-self:center;width:min(72vw,clamp(600px,calc((100svh - 380px) * 1.25),900px))!important;max-width:100%;
+ margin:0!important;padding:0!important;border:0!important;border-radius:20px!important;
+ background:transparent!important;box-shadow:none!important;overflow:hidden;transform:none!important;
+}
+html body.studio-detail #top.case-cover--shared .case-preview { aspect-ratio:1.25;border-radius:inherit; }
+html[data-cover-held] [data-shared-title],
+html[data-cover-held] [data-shared-media],
+html[data-cover-shared-hidden] [data-shared-title],
+html[data-cover-shared-hidden] [data-shared-media] { visibility:hidden!important; }
+html[data-cover-held] [data-cover-detail] { opacity:0!important; }
+@media(max-width:760px) {
+ html body.studio-detail #main > #top.case-cover--shared {
+  grid-template-columns:1fr;align-content:start;gap:26px;padding:100px 24px 48px!important;
+ }
+ html body.studio-detail #top.case-cover--shared h1 { font-size:clamp(44px,14.8vw,72px)!important; }
+ html body.studio-detail #main #top.case-cover--shared > .case-cover-media { grid-column:1;width:100%!important;border-radius:16px!important; }
+ html body.studio-detail #top.case-cover--shared .case-cover-details { grid-row:3;padding:0; }
+ html body.studio-detail #top.case-cover--shared .case-deck {font-size:19px;max-width:none;margin-bottom:18px;}
+ html body.studio-detail #top.case-cover--shared .case-meta {font-size:12px;}
+}

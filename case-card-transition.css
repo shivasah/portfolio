@@ -1,0 +1,23 @@
+/* The top-layer dialog reveals the actual homepage around the growing card. */
+#case-sheet[data-case-transition="expand"]::backdrop { background:transparent;backdrop-filter:none; }
+#case-sheet[data-case-transition="expand"] .sheet-veil { background:transparent;backdrop-filter:none; }
+#case-sheet[data-case-transition="expand"] .sheet-panel { background:var(--case-cover-colour);box-shadow:none; }
+#case-sheet[data-card-morphing="true"] .sheet-panel { border-radius:0; }
+#case-sheet[data-card-morphing="true"] .sheet-toolbar { visibility:hidden; }
+#case-sheet[data-case-transition="expand"] .sheet-content { background:var(--case-cover-colour); }
+#case-sheet[data-case-transition="expand"] #case-frame { transition:none; }
+#case-sheet[data-case-transition="expand"] #case-frame[data-ready="false"]:not([data-cover-ready="true"]) { opacity:0; }
+#case-sheet[data-case-transition="expand"] .sheet-loading { color:var(--studio-ink); }
+.case-card-snapshot.studio-work { position:absolute;inset:0 auto auto 0;z-index:3;padding:0;margin:0;background:transparent;pointer-events:none;transform-origin:0 0;will-change:transform,opacity; }
+.case-shared-layer { position:absolute;inset:0;z-index:3;pointer-events:none; }
+.case-shared-layer .case-card-snapshot { z-index:1; }
+.case-flight-word { position:absolute;left:0;top:0;z-index:5;display:block;margin:0;padding:0;white-space:pre;transform-origin:0 0;will-change:transform; }
+.case-flight-image { position:absolute;left:0;top:0;z-index:4;overflow:hidden;transform-origin:0 0;will-change:transform; }
+html body .project-scene[data-case-transition-source] { visibility:hidden!important; }
+html body .project-stage > .project-scene { cursor:pointer; }
+html body .project-stage > .project-scene:has(:focus-visible) { outline:2px solid var(--studio-ink);outline-offset:5px; }
+/* Keep the underlay's clean white margin when the chapter menu is opened. */
+#case-sheet[data-underlay-visible="true"] .sheet-veil { background:#fff; }
+@media(prefers-reduced-motion:reduce) {
+ #case-sheet[data-case-transition="expand"] #case-frame { transition:none; }
+}

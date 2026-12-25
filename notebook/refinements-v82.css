@@ -1,0 +1,105 @@
+/* V82; single clean header pill across light and dark page sections. */
+.site-header.site-header--floating,
+.site-header.site-header--floating[data-theme="dark"],
+.site-header.site-header--floating[data-theme="light"] {
+  background: transparent !important;
+}
+
+.site-header--floating .site-header__combo-pill,
+.site-header[data-theme="dark"] .site-header__combo-pill,
+.site-header[data-theme="light"] .site-header__combo-pill {
+  background: rgba(243,240,231,.96) !important;
+  border: 1px solid rgba(41,46,38,.12) !important;
+  box-shadow: 0 8px 28px rgba(41,46,38,.10) !important;
+  color: #292e26 !important;
+}
+
+/* The signature is part of the outer pill, never a second/nested pill. */
+.site-header--floating .header-logo,
+.site-header[data-theme="dark"] .header-logo,
+.site-header[data-theme="light"] .header-logo {
+  position: static !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: #292e26 !important;
+  overflow: visible !important;
+}
+
+.site-header--floating .header-lastoria-v70,
+.site-header[data-theme="dark"] .header-lastoria-v70,
+.site-header[data-theme="light"] .header-lastoria-v70 {
+  display: block !important;
+  width: 88px !important;
+  height: 36px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: transparent !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.site-header--floating .site-menu-trigger,
+.site-header[data-theme="dark"] .site-menu-trigger,
+.site-header[data-theme="light"] .site-menu-trigger {
+  background: #9c4e3b !important;
+  color: #292e26 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.site-header--floating .site-menu-trigger:hover,
+.site-header[data-theme="dark"] .site-menu-trigger:hover,
+.site-header[data-theme="light"] .site-menu-trigger:hover {
+  background: #9c4e3b !important;
+  color: #292e26 !important;
+}
+
+@media (max-width:620px) {
+  .site-header--floating .header-lastoria-v70,
+  .site-header[data-theme="dark"] .header-lastoria-v70,
+  .site-header[data-theme="light"] .header-lastoria-v70 {
+    width: 74px !important;
+    height: 31px !important;
+  }
+}
+
+
+/* V84; the floating menu trigger is also the close control. */
+body.menu-open .site-header.site-header--floating {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: none !important;
+  z-index: 1305 !important;
+}
+body.menu-open .site-header__combo-pill {
+  min-height: 56px !important;
+  padding: 4px !important;
+  gap: 0 !important;
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  pointer-events: none !important;
+}
+body.menu-open .site-header--floating .header-logo {
+  width: 0 !important;
+  min-width: 0 !important;
+  height: 48px !important;
+  margin: 0 !important;
+  opacity: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+body.menu-open .site-header--floating .site-menu-trigger { pointer-events: auto !important; }
+.site-menu__bar { justify-content: flex-start !important; }
+.site-menu__close { display: none !important; }
+@media (max-width:620px) {
+  body.menu-open .site-header__combo-pill { min-height:52px !important; padding:4px !important; }
+  body.menu-open .site-header--floating .header-logo { height:44px !important; }
+}
